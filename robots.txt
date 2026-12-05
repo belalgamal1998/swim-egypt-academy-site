@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://belalgamal1998.github.io/swim-egypt-academy-site/sitemap.xml
