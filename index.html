@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swim Egypt Academy | Swimming lessons in Rehab, New Cairo</title>
+<meta name="description" content="Swim Egypt Academy: swimming lessons in a heated pool in Rehab, New Cairo. Small groups of 4-5, levels and monthly evaluations.">
+<meta property="og:title" content="Swim Egypt Academy"><meta property="og:description" content="Heated pool, small groups, monthly evaluations. Rehab, New Cairo.">
+<meta name="theme-color" content="#06294f">
+<style>
+:root{--navy:#06294f;--deep:#041d38;--teal:#0f9fb5;--cyan:#22c3d6;--red:#f5273c;--wa:#25d366;--bg:#f5f8fc;--ink:#0a2540;--mut:#4a6179;--line:#e3eaf2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:inherit}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+svg{display:block}
+/* top bar */
+.top{background:var(--navy);color:#fff;font-size:13px}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;min-height:34px;gap:12px}
+.top a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600}
+.top svg{width:14px;height:14px;fill:var(--cyan)}
+/* header */
+.hd{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+.hd img{height:44px;width:auto;display:block}
+.nav{display:flex;gap:26px;align-items:center;margin-left:auto;margin-right:22px}
+.nav a{text-decoration:none;font-weight:600;font-size:15px;padding:6px 0;border-bottom:3px solid transparent}
+.nav a:hover,.nav a.on{border-color:var(--cyan)}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:11px 22px;font-weight:700;font-size:15px;text-decoration:none;color:#fff;background:var(--navy);border:0;cursor:pointer;font-family:inherit}
+.pill svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pill.wa{background:var(--wa);color:#04361c}.pill.wh{background:#fff;color:var(--navy)}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;align-items:center;justify-content:center}
+.burger i{display:block;width:20px;height:2px;background:var(--navy);box-shadow:0 6px 0 var(--navy),0 -6px 0 var(--navy)}
+/* hero */
+.hero{background:linear-gradient(90deg,rgba(4,29,56,.82) 0%,rgba(6,41,79,.5) 40%,rgba(6,41,79,.06) 75%,rgba(6,41,79,0) 100%),url(pool-d.webp) 50% 55%/cover no-repeat,var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr;min-height:430px;gap:30px;align-items:center;padding-top:64px;padding-bottom:84px}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.hero h1{font-size:clamp(32px,5.2vw,54px);line-height:1.1;margin:10px 0 14px;font-weight:800}
+.hero p{font-size:clamp(16px,2.2vw,19px);opacity:.92;max-width:520px;margin:0 0 24px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .card{background:#fff;border-radius:26px;padding:22px;box-shadow:0 20px 50px rgba(0,0,0,.3);justify-self:center;width:min(100%,360px)}
+.hero .card img{width:100%;height:auto;display:block}
+.hero:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:44px;background:var(--bg);clip-path:ellipse(70% 100% at 50% 100%)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.chips b{font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);border-radius:999px;padding:6px 13px}
+/* sections */
+section{padding:56px 0}
+.sh{text-align:center;max-width:640px;margin:0 auto 34px}
+.sh .eyebrow{color:var(--teal)}
+.sh h2{font-size:clamp(26px,4.2vw,36px);margin:6px 0 8px;color:var(--navy);line-height:1.2}
+.sh p{margin:0;color:var(--mut)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cls{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.ico svg{width:24px;height:24px;fill:#fff}
+.cls h3{margin:0 0 6px;font-size:21px;color:var(--navy)}
+.cls p{margin:0 0 12px;color:var(--mut);font-size:15px}
+.cls ul{list-style:none;margin:0 0 16px;padding:0;font-size:14px;font-weight:600}
+.cls li{display:flex;align-items:center;gap:8px;padding:3px 0}
+.cls li:before{content:"";width:7px;height:7px;border-right:2px solid var(--cyan);border-bottom:2px solid var(--cyan);transform:rotate(-45deg);flex:0 0 7px}
+.cls .lnk{margin-top:auto;color:var(--navy);font-weight:800;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0 0}@media(max-width:760px){.gal{grid-template-columns:1fr}}.gal .ph{margin:0}.ph{margin:26px 0 0;border-radius:24px;overflow:hidden;box-shadow:0 12px 30px rgba(6,41,79,.12)}.ph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+/* ladies block (separate, removable) */
+#ladies{padding:0 0 56px}
+.banner{background:linear-gradient(120deg,var(--deep),var(--navy) 60%,#0b4a7a);color:#fff;border-radius:30px;padding:38px;display:flex;gap:30px;align-items:center;justify-content:space-between}
+.banner .ico{width:96px;height:96px;border-radius:26px;background:rgba(255,255,255,.12);margin:0;flex:0 0 96px}
+.banner .ico svg{width:46px;height:46px}
+.banner h2{font-size:clamp(24px,4vw,34px);margin:6px 0 6px}
+.banner p{margin:0 0 16px;opacity:.9}
+.banner .chips{margin:0 0 18px}
+.banner .txt{flex:1}
+/* branch */
+.sec-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.branch{max-width:520px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 10px 30px rgba(6,41,79,.07)}
+.bimg{background:linear-gradient(135deg,#d9f6fb,#bfe9f2);border-radius:16px;height:150px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.bimg img{height:84px;width:auto}
+.btag{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.btag span{font-size:12px;font-weight:700;background:#d9f6fb;color:#0a5f6e;border-radius:999px;padding:3px 12px}
+.btag em{font-style:normal;font-weight:800;color:var(--teal)}
+.branch h3{margin:0;font-size:24px;color:var(--navy)}
+.branch .addr{margin:2px 0 14px;color:var(--mut)}
+.tm{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:16px}
+.tm div{display:flex;justify-content:space-between;gap:12px;padding:9px 14px;font-size:14px;border-bottom:1px solid #eef3f8}
+.tm div:last-child{border:0}.tm b{color:var(--navy)}.tm span{color:var(--mut)}
+.brow{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.brow a{font-weight:800;text-decoration:none;color:var(--navy);display:inline-flex;gap:6px;align-items:center}
+.note{font-size:13px;color:var(--mut);margin:0 0 14px}
+/* inquiry */
+.inq{background:#eef2fa;border-radius:30px;padding:40px;display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.inq h2{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:8px 0 10px;color:var(--navy)}
+.inq p{margin:0 0 20px;color:var(--mut)}
+.form{background:#fff;border-radius:22px;padding:24px;box-shadow:0 16px 40px rgba(6,41,79,.1)}
+.form label{display:block;font-size:13px;font-weight:700;margin:0 0 6px}
+.form input,.form select{width:100%;border:1px solid var(--line);border-radius:14px;padding:13px 14px;font:inherit;background:#fff;margin-bottom:14px;color:var(--ink)}
+.form .pill{width:100%;justify-content:center;padding:14px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+/* footer */
+.ft{background:var(--deep);color:#dbe8f5;padding:48px 0 0}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;padding-bottom:34px}
+.ft img{height:46px;width:auto;background:#fff;border-radius:10px;padding:4px 8px;display:block;margin-bottom:14px}
+.ft h4{margin:0 0 12px;color:#fff;font-size:17px}
+.ft p{margin:0 0 12px;font-size:14px;opacity:.85}
+.ft ul{list-style:none;margin:0;padding:0}.ft li{padding:4px 0;font-size:14px}.ft a{text-decoration:none;opacity:.9}.ft a:hover{opacity:1;text-decoration:underline}
+.soc{display:flex;gap:10px}.soc a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center}
+.soc svg{width:18px;height:18px;fill:#fff}
+.cp{border-top:1px solid rgba(255,255,255,.15);padding:16px 0;font-size:13px;opacity:.8}
+/* floating */
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;background:var(--wa);color:#04361c;border-radius:999px;padding:13px 20px;font-weight:800;text-decoration:none;display:flex;gap:8px;align-items:center;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.fab svg{width:20px;height:20px;fill:currentColor}
+@media(max-width:760px){.hero{background:linear-gradient(180deg,rgba(4,29,56,.78) 0%,rgba(6,41,79,.5) 60%,rgba(6,41,79,.15) 100%),url(pool-m.webp) 50% 60%/cover no-repeat,var(--navy)}.hero .wrap{min-height:0}}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,1fr)}.inq{grid-template-columns:1fr}.hero .wrap{grid-template-columns:1fr}.hero .card{display:none}}
+@media(max-width:760px){
+ .nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:8px 20px 16px;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(6,41,79,.12)}
+ .nav.open{display:flex}.nav a{padding:13px 0;border-bottom:1px solid var(--line)}
+ .burger{display:flex;margin-left:auto}.hd .pill{display:none}
+ .grid4{grid-template-columns:1fr}.banner{flex-direction:column;align-items:flex-start;padding:26px}
+ .fg{grid-template-columns:1fr}.inq{padding:24px}.f2{grid-template-columns:1fr}
+ .top .tx{display:none}section{padding:42px 0}.fab span{display:none}.fab{padding:14px}
+}
+.rate{background:#fff;border-bottom:1px solid var(--line)}.rate .wrap{display:flex;gap:10px 18px;align-items:center;justify-content:center;flex-wrap:wrap;padding:16px 20px;font-weight:700;color:var(--navy)}.rate .st{color:#f5a623;letter-spacing:2px;font-size:20px}.rate .vf{background:#e6f7fa;color:#0b7285;border-radius:999px;padding:4px 12px;font-size:13px}.hrs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:6px}.hrs div{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px}.hrs b{display:block;color:var(--teal);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.hrs span{font-size:22px;font-weight:800;color:var(--navy)}.hrs small{display:block;margin-top:6px;color:#4b5d73}@media(max-width:760px){.hrs{grid-template-columns:1fr}.hd .wrap{min-height:76px}.hd img{height:54px}}
+</style></head><body>
+<div class="top"><div class="wrap">
+<a href="tel:+201068007852"><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>01068007852</a>
+<span class="tx">Heated pool &middot; Rehab, New Cairo</span>
+<a href="https://wa.me/201068007852"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg>WhatsApp</a>
+</div></div>
+<header class="hd"><div class="wrap">
+<a href="#top"><img src="logo.webp" width="150" height="62" alt="Swim Egypt Academy"></a>
+<nav class="nav" id="nav"><a class="on" href="#top">Home</a><a href="#classes">Classes</a><a href="#ladies">Ladies</a><a href="#branch">Location</a><a href="#contact">Contact</a></nav>
+<a class="pill" href="https://wa.me/201068007852?text=Hello%20Swim%20Egypt%20Academy%2C%20I%20would%20like%20to%20book%20a%20class.">Book now <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<button class="burger" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')"><i></i></button>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0"><div class="wrap">
+<div><div class="eyebrow">Swim Egypt Academy</div>
+<h1>Learn to swim with confidence</h1>
+<p>Swimming lessons in a heated pool in Rehab, New Cairo. Small groups, clear levels and a monthly evaluation.</p>
+<div class="cta"><a class="pill wa" href="https://wa.me/201068007852?text=Hello%20Swim%20Egypt%20Academy%2C%20I%20would%20like%20to%20book%20a%20class.">WhatsApp us</a><a class="pill wh" href="tel:+201068007852">Call 01068007852</a></div>
+<div class="chips"><b>Heated pool</b><b>Groups of 4-5</b><b>Levels</b><b>Monthly evaluation</b></div></div>
+</div></section>
+<div class="rate"><div class="wrap"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>5.0 on Google &middot; 13 reviews</span><span class="vf">Verified page</span></div></div>
+
+<section id="classes"><div class="wrap">
+<div class="sh"><div class="eyebrow">Our classes</div><h2>Pick the class that fits you</h2><p>Every swimmer follows our level program with a monthly evaluation.</p></div>
+<div class="grid4">
+<article class="cls"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.6"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7z"/></svg></div><h3>Kids</h3><p>Group lessons for children.</p><ul><li>Groups of 4-5 swimmers</li><li>Level program</li></ul><a class="lnk" href="https://wa.me/201068007852?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20Kids%20classes." >Ask about Kids &rarr;</a></article>
+<article class="cls"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.6"/><path d="M12 13c-3 0-5 2-5.5 5L5 21h14l-1.5-3c-.5-3-2.5-5-5.5-5z"/></svg></div><h3>Ladies</h3><p>Swimming lessons for women.</p><ul><li>Friday and Saturday, 7-10 AM</li><li>Level program</li></ul><a class="lnk" href="https://wa.me/201068007852?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20Ladies%20classes.">Ask about Ladies &rarr;</a></article>
+<article class="cls"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.2"/><circle cx="16.5" cy="8.5" r="2.7"/><path d="M2 20c0-3.5 2.5-6 6-6s6 2.5 6 6zM14.5 14.3c3.5-.5 7 1.5 7 5.7h-5.5c0-2-.5-3.8-1.5-5.7z"/></svg></div><h3>Semi-private</h3><p>A small class of 2 swimmers.</p><ul><li>Faster progress</li><li>More coach attention</li></ul><a class="lnk" href="https://wa.me/201068007852?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20Semi-private%20classes.">Ask about Semi-private &rarr;</a></article>
+<article class="cls"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.3 6.8.7-5.1 4.6 1.5 6.7L12 16.8 5.9 20.3l1.5-6.7L2.3 9l6.8-.7z"/></svg></div><h3>Private</h3><p>One swimmer, one coach.</p><ul><li>Fully focused sessions</li><li>Book a time that suits you</li></ul><a class="lnk" href="https://wa.me/201068007852?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20Private%20classes.">Ask about Private &rarr;</a></article>
+</div>
+<div class="gal"><figure class="ph"><img src="coach-child.webp" width="800" height="600" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"></figure><figure class="ph"><img src="group.webp" width="800" height="600" loading="lazy" alt="A coach with a group of smiling young swimmers at the pool edge"></figure><figure class="ph"><img src="sunset4.webp" width="800" height="600" loading="lazy" alt="A young swimmer in the pool at sunset"></figure></div>
+</div></section>
+
+<section id="hours"><div class="wrap"><div class="sh"><div class="eyebrow">Opening hours</div><h2>When to swim</h2></div><div class="hrs"><div><b>Sunday - Thursday</b><span>4 PM - 11 PM</span><small>Kids, semi-private and private</small></div><div><b>Ladies, Fri &amp; Sat</b><span>7 AM - 10 AM</span><small>Women-only sessions</small></div><div><b>Friday &amp; Saturday</b><span>Mixed sessions</span><small>Friday until 5 PM<br>Saturday 10 AM - 11 PM</small></div></div></div></section>
+<!-- LADIES BLOCK: self-contained, delete this whole <section id="ladies"> to remove it -->
+<section id="ladies"><div class="wrap"><div class="banner">
+<div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.6"/><path d="M12 13c-3 0-5 2-5.5 5L5 21h14l-1.5-3c-.5-3-2.500-5-5.500-5z"/></svg></div>
+<div class="txt"><div class="eyebrow">Ladies</div><h2>Swimming lessons for women</h2><p>Ladies sessions run on Friday and Saturday, 7:00 AM - 10:00 AM, in a heated pool with clear levels and a monthly evaluation.</p>
+<div class="chips"><b>Fri &amp; Sat</b><b>7:00 AM - 10:00 AM</b><b>Heated pool</b></div>
+<a class="pill wh" href="https://wa.me/201068007852?text=Hello%2C%20I%20would%20like%20to%20ask%20about%20Ladies%20classes.">More and booking &rarr;</a></div>
+</div></div></section>
+
+<section id="branch" class="sec-alt"><div class="wrap">
+<div class="sh"><div class="eyebrow">Our branch</div><h2>Find us in Rehab</h2><p>Come and see the pool.</p></div>
+<article class="branch"><div class="bimg"><img src="logo.webp" alt=""></div>
+<div class="btag"><span>New Cairo</span><em>01</em></div>
+<h3>Rehab branch</h3><p class="addr">Rehab, New Cairo, Egypt</p>
+<div class="tm">
+<div><b>Sunday</b><span>4:00 PM - 11:00 PM</span></div><div><b>Monday</b><span>4:00 PM - 11:00 PM</span></div><div><b>Tuesday</b><span>4:00 PM - 11:00 PM</span></div><div><b>Wednesday</b><span>4:00 PM - 11:00 PM</span></div><div><b>Thursday</b><span>4:00 PM - 11:00 PM</span></div><div><b>Friday</b><span>Ladies 7-10 AM &middot; Mixed until 5 PM</span></div><div><b>Saturday</b><span>Ladies 7-10 AM &middot; Mixed 10 AM - 11 PM</span></div>
+</div>
+<p class="note">Ladies-only sessions run on Friday and Saturday mornings. Message us to confirm the slot for your level.</p>
+<div class="brow"><a href="https://www.google.com/maps/search/?api=1&query=Swim+Egypt+Academy+Rehab+New+Cairo">Directions &rarr;</a><a href="https://wa.me/201068007852?text=Hello%2C%20I%20would%20like%20to%20book%20at%20the%20Rehab%20branch.">Book at this branch &rarr;</a></div>
+</article></div></section>
+
+<section id="contact"><div class="wrap"><div class="inq">
+<div><div class="eyebrow" style="color:var(--teal)">Quick inquiry</div><h2>Have a question? We reply fast</h2><p>Send us a message on WhatsApp, or fill the form and it opens WhatsApp with your details ready.</p>
+<a class="pill wa" href="https://wa.me/201068007852">Chat on WhatsApp</a></div>
+<form class="form" onsubmit="return go(event)">
+<div class="f2"><div><label for="n">Name</label><input id="n" placeholder="Your name" autocomplete="name"></div><div><label for="c">Class</label><select id="c"><option>Kids</option><option>Ladies</option><option>Semi-private</option><option>Private</option></select></div></div>
+<label for="m">Message (optional)</label><input id="m" placeholder="e.g. my child is 6 years old">
+<button class="pill" type="submit">Open WhatsApp</button></form>
+</div></div></section>
+</main>
+
+<footer class="ft"><div class="wrap">
+<div class="fg">
+<div><img src="logo.webp" width="113" height="46" alt="Swim Egypt Academy"><p>Swimming lessons in a heated pool in Rehab, New Cairo.</p>
+<div class="soc"><a href="https://www.instagram.com/swimegyptacademy" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2a2.5 2.5 0 1 0 2.5 2.5A2.5 2.5 0 0 0 12 9.5zM17.3 6a1.1 1.1 0 1 1-1.1 1.1A1.1 1.1 0 0 1 17.3 6z"/></svg></a></div></div>
+<div><h4>Quick links</h4><ul><li><a href="#top">Home</a></li><li><a href="#classes">Classes</a></li><li><a href="#ladies">Ladies</a></li><li><a href="#branch">Location</a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+201068007852">01068007852</a></li><li><a href="https://wa.me/201068007852">WhatsApp</a></li><li><a href="https://www.instagram.com/swimegyptacademy">@swimegyptacademy</a></li></ul></div>
+</div><div class="cp">&copy; 2026 Swim Egypt Academy. All rights reserved.</div></div></footer>
+<a class="fab" href="https://wa.me/201068007852" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span>WhatsApp</span></a>
+<script>function go(e){e.preventDefault();var t='Hello Swim Egypt Academy, my name is '+(n.value||'-')+'. I am interested in: '+c.value+'.'+(m.value?' '+m.value:'');window.open('https://wa.me/201068007852?text='+encodeURIComponent(t),'_blank','noopener');return false}</script>
+</body></html>
