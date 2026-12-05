@@ -4,7 +4,7 @@ doc.classList.add('js');
 var T={
 en:{skip:'Skip to content',topTx:'Heated pool \u00b7 Rehab, New Cairo',nClasses:'Classes',nLadies:'Ladies',nHours:'Hours',nFaq:'FAQ',nContact:'Contact',book:'Book now',
 hEy:'Swim Egypt Academy \u00b7 Rehab, New Cairo',hH1:'Learn to swim with confidence',hP:'Small groups of 4 to 5 swimmers in a heated pool, with a clear level program and a monthly evaluation for every swimmer.',hTrial:'Book a trial session',hCall:'Call 01068007852',
-c1:'Heated pool',c2:'Groups of 4 to 5',c3:'Level program',c4:'Monthly evaluation',rate:'5.0 on Google',rate2:'13 reviews \u00b7 Verified page',
+c1:'Heated pool',c2:'Groups of 4 to 5',c3:'Level program',c4:'Monthly evaluation',h1t:'4 PM – 11 PM',h2t:'7 AM – 10 AM',ag1:'3-5',ag2:'6-9',ag3:'10-14',cp:'© 2026 Swim Egypt Academy',rate:'5.0 on Google',rate2:'13 reviews \u00b7 Verified page',
 w1h:'Heated pool',w1p:'Learn in warm water, comfortable for beginners and kids.',w2h:'Small groups',w2p:'4 to 5 swimmers per coach. Semi-private for 2, private for 1.',w3h:'Level program',w3p:'Every level has its own requirements, so each swimmer knows what comes next.',w4h:'Monthly evaluation',w4p:'A monthly evaluation decides when a swimmer moves up a level.',
 clEy:'Our classes',clH:'Pick the class that fits you',clP:"Tell us your swimmer's age and we will suggest the right group.",ageH:'How old is your swimmer?',adult:'Adult',
 tKids:'Group of 4 to 5',kH:'Kids',kP:'Group lessons that build water confidence, then technique.',k1:'4 to 5 swimmers per group',k2:'Level program',ask:'Ask about this class',
@@ -21,11 +21,11 @@ note3:'Tap "Book now" and your message is ready.',fitKids:'Best fit: a Kids grou
 msgTrial:"Hi, I'd like to book a trial session",msgFor:' for a ',msgYo:'-year-old',msgAdult:'n adult',msgClass:' ({c} class)',msgEnd:'.',langBtn:'AR',langLbl:'AR, switch language to Arabic'},
 ar:{skip:'تخطَّ إلى المحتوى',topTx:'مسبح مُدفأ · الرحاب، القاهرة الجديدة',nClasses:'الحصص',nLadies:'السيدات',nHours:'المواعيد',nFaq:'أسئلة',nContact:'تواصل',book:'احجز الآن',
 hEy:'سويم إيجيبت أكاديمي · الرحاب، القاهرة الجديدة',hH1:'تعلّم السباحة بثقة',hP:'مجموعات صغيرة من ٤ إلى ٥ سباحين في مسبح مُدفأ، مع برنامج مستويات واضح وتقييم شهري لكل سباح.',hTrial:'احجز حصة تجريبية',hCall:'اتصل 01068007852',
-c1:'مسبح مُدفأ',c2:'مجموعات من ٤ إلى ٥',c3:'برنامج مستويات',c4:'تقييم شهري',rate:'٥٫٠ على جوجل',rate2:'١٣ تقييمًا · صفحة موثّقة',
+c1:'مسبح مُدفأ',c2:'مجموعات من ٤ إلى ٥',c3:'برنامج مستويات',c4:'تقييم شهري',h1t:'٤ م – ١١ م',h2t:'٧ ص – ١٠ ص',ag1:'٣–٥',ag2:'٦–٩',ag3:'١٠–١٤',cp:'© ٢٠٢٦ سويم إيجيبت أكاديمي',rate:'٥٫٠ على جوجل',rate2:'١٣ تقييمًا · صفحة موثّقة',
 w1h:'مسبح مُدفأ',w1p:'تعلّم في مياه دافئة، مريحة للمبتدئين والأطفال.',w2h:'مجموعات صغيرة',w2p:'٤ إلى ٥ سباحين لكل مدرب. شبه خاص لاثنين، وخاص لسباح واحد.',w3h:'برنامج مستويات',w3p:'لكل مستوى متطلباته، فيعرف كل سباح ما الخطوة التالية.',w4h:'تقييم شهري',w4p:'التقييم الشهري هو اللي يحدد متى ينتقل السباح لمستوى أعلى.',
 clEy:'حصصنا',clH:'اختر الحصة المناسبة لك',clP:'قل لنا عمر السباح ونرشّح لك المجموعة المناسبة.',ageH:'كم عمر السباح؟',adult:'بالغ',
 tKids:'مجموعة من ٤ إلى ٥',kH:'الأطفال',kP:'حصص جماعية تبني الثقة في الماء ثم التكنيك.',k1:'٤ إلى ٥ سباحين في المجموعة',k2:'برنامج مستويات',ask:'اسأل عن هذه الحصة',
-tLad:'الجمعة والسبت، ٧-١٠ ص',lH:'السيدات',lP:'حصص للسيدات فقط في الصباح، في نفس المسبح المُدفأ.',l1:'الجمعة والسبت، من ٧ إلى ١٠ ص',l2:'برنامج مستويات',
+tLad:'الجمعة والسبت ٧–١٠ ص',lH:'السيدات',lP:'حصص للسيدات فقط في الصباح، في نفس المسبح المُدفأ.',l1:'الجمعة والسبت، من ٧ إلى ١٠ ص',l2:'برنامج مستويات',
 tSemi:'سباحان',sH:'شبه خاص',sP:'حصة لاثنين فقط، فيركّز المدرب على كل سباح.',s1:'سباحان فقط',s2:'تقدّم أسرع',tPriv:'سباح واحد',pH:'خاص',pP:'سباح واحد ومدرب واحد، في الوقت المناسب لك.',p1:'حصص مركّزة بالكامل',p2:'للأطفال والكبار',
 bEy:'السيدات',bH:'دروس سباحة للسيدات',bP:'حصص السيدات يوم الجمعة والسبت من ٧ إلى ١٠ صباحًا، في مسبح مُدفأ مع مستويات واضحة وتقييم شهري.',bBtn:'احجزي حصة للسيدات',
 hrEy:'مواعيد العمل',hrH:'متى تسبح',h1b:'من الأحد إلى الخميس',h1s:'أطفال، شبه خاص وخاص',h2b:'السيدات، الجمعة والسبت',h2s:'حصص للسيدات فقط',h3b:'الجمعة والسبت',h3t:'حصص مختلطة',h3s:'الجمعة حتى ٥ م<br>السبت ١٠ ص - ١١ م',
@@ -33,13 +33,14 @@ brEy:'فرعنا',brH:'تجدنا في الرحاب',brP:'تعال شوف الم
 fEy:'أسئلة',fH:'قبل ما تحجز',q1:'ما الأعمار التي تدرّبونها؟',a1:'أطفال وكبار. أخبرنا بعمر السباح على واتساب ونضعه في المجموعة والمستوى المناسبين.',q2:'هل يمكن حجز حصة تجريبية؟',a2:'نعم. راسلنا على واتساب ونحجز لك حصة تجريبية واحدة.',q3:'ماذا نُحضر معنا؟',a3:'ملابس سباحة، وغطاء رأس، ونظارة سباحة، ومنشفة.',q4:'كيف تعمل المستويات والتقييم؟',a4:'كل سباح يتبع برنامج المستويات. كل شهر يوجد تقييم، وهو الذي يحدد متى ينتقل السباح للمستوى التالي.',q5:'كيف أحجز؟',a5:'اضغط أي زر واتساب. رسالتك جاهزة، وعليك فقط الإرسال.',
 iEy:'استفسار سريع',iH:'احكِ لنا عن سباحك',iP:'املأ البيانات ويفتح واتساب برسالتك جاهزة. لا يتم تخزين أي شيء على هذا الموقع.',fName:'اسمك',fAge:'عمر السباح',fCls:'الحصة',fAny:'لسه مش متأكد',fSend:'أرسل على واتساب',fNote:'نرد عليك على واتساب.',
 fAbout:'دروس سباحة في مسبح مُدفأ في الرحاب، القاهرة الجديدة.',fCt:'تواصل',fLn:'استكشف',stW:'واتساب',stC:'اتصل',
-days:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],ladiesShort:'سيدات ٧-١٠ ص · ',openNow:'الحصص شغالة الآن',closed:'لا حصص الآن',until:'حتى',opens:'الحصة القادمة:',today:'اليوم',tomorrow:'غدًا',
+days:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],ladiesShort:'سيدات ٧–١٠ ص · ',openNow:'الحصص شغالة الآن',closed:'لا حصص الآن',until:'حتى',opens:'الحصة القادمة:',today:'اليوم',tomorrow:'غدًا',
 fitKids:'الأنسب: مجموعة الأطفال. راسلنا ونضع السباح في المستوى المناسب.',fitAd:'الأنسب: السيدات أو الخاص. راسلنا ونحدد الوقت المناسب.',
 msgTrial:'مرحبًا، أريد حجز حصة تجريبية',msgFor:' لسباح عمره ',msgYo:' سنوات',msgAdult:'بالغ',msgClass:' (حصة {c})',msgEnd:'.',langBtn:'EN',langLbl:'EN, switch language to English'}};
 var lang='en',age='',cls='';
 try{var sv=localStorage.getItem('lang');if(sv==='ar')lang='ar'}catch(e){}
 var DAYS_HRS=[[16,23],[16,23],[16,23],[16,23],[16,23],[7,17],[7,23]];
-function fmt(h){var s=h>=12?(lang==='ar'?'م':'PM'):(lang==='ar'?'ص':'AM');var x=h%12||12;return x+(lang==='ar'?' ':' ')+s}
+function arD(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
+function fmt(h){var s=h>=12?(lang==='ar'?'م':'PM'):(lang==='ar'?'ص':'AM');var x=h%12||12;return (lang==='ar'?arD(x):x)+' '+s}
 function msg(c){var t=T[lang],m=t.msgTrial;
  if(age){ if(lang==='en'){m+=t.msgFor+(age==='adult'?'n adult':age+t.msgYo)}else{m+=' لسباح '+(age==='adult'?'بالغ':'عمره '+age+t.msgYo)} }
  if(c&&c!=='trial'&&c!=='book'){m+=t.msgClass.replace('{c}',c)} 
@@ -54,7 +55,7 @@ function status(){var t=T[lang],n=cairo(),r=DAYS_HRS[n.d],on=n.h>=r[0]&&n.h<r[1]
  ['open','open2'].forEach(function(id){var el=$('#'+id);el.className=(id==='open'?'open ':'open2 ')+(on?'on':'off');$('.tt',el).textContent=s});
  $$('#tm div').forEach(function(x,i){x.className=i===n.d?'today':''})}
 function table(){var t=T[lang],h='';for(var i=0;i<7;i++){var r=DAYS_HRS[i],v;
- if(i===5)v=t.ladiesShort+(lang==='ar'?'مختلط حتى ٥ م':'Mixed until 5 PM');else if(i===6)v=t.ladiesShort+(lang==='ar'?'مختلط ١٠ ص - ١١ م':'Mixed 10 AM - 11 PM');else v=fmt(16)+' - '+fmt(23);
+ if(i===5)v=t.ladiesShort+(lang==='ar'?'مختلط حتى ٥ م':'Mixed until 5 PM');else if(i===6)v=t.ladiesShort+(lang==='ar'?'مختلط ١٠ ص – ١١ م':'Mixed 10 AM - 11 PM');else v=fmt(16)+' – '+fmt(23);
  h+='<div><b>'+t.days[i]+'</b><span>'+v+'</span></div>'}
  $('#tm').innerHTML=h}
 function apply(){var t=T[lang];doc.lang=lang;doc.dir=lang==='ar'?'rtl':'ltr';
