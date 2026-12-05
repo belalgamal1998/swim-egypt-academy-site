@@ -1,0 +1,26 @@
+name: decode-assets-2
+on:
+  push:
+    paths:
+      - 'decode2.trigger'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode files
+        run: |
+          for f in *.b64; do
+            [ -e "$f" ] || continue
+            base64 -d "$f" > "${f%.b64}"
+            git rm -q "$f"
+          done
+          git rm -q --ignore-unmatch decode2.trigger
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Add v8 assets" || echo "nothing to commit"
+          git push
