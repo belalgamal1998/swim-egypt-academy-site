@@ -19,7 +19,7 @@ a{color:inherit}img{max-width:100%}svg{display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 var(--s3)}
 :focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.skip:focus{width:auto;height:auto;clip-path:none;inset-inline-start:var(--s2);top:var(--s2);z-index:99;background:#fff;padding:10px 16px;border-radius:10px}
-h1,h2,h3{line-height:1.12;margin:0;letter-spacing:-.02em;font-weight:800}
+h1,h2,h3{line-height:1.12;margin:0;letter-spacing:-.02em;font-weight:800}[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{letter-spacing:0}
 .eyebrow{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
 [dir=rtl] .eyebrow{letter-spacing:0}
 .sh{text-align:center;max-width:640px;margin:0 auto var(--s5)}.sh h2{font-size:clamp(28px,4vw,40px);margin:10px 0 12px}.sh p{margin:0;color:var(--mut);font-size:17px}
@@ -77,7 +77,7 @@ section{padding:var(--s6) 0}
 .cls:hover{transform:translateY(-4px);box-shadow:var(--sh2)}.cls.fit{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(34,195,214,.35),var(--sh2)}
 .cls .ph{aspect-ratio:3/2;background:linear-gradient(135deg,var(--navy),#0b4a7a);display:flex;align-items:center;justify-content:center;position:relative}
 .cls .ph img{width:100%;height:100%;object-fit:cover;display:block}.cls .ph .ico{width:64px;height:64px;background:rgba(255,255,255,.15)}.cls .ph .ico svg{stroke:#fff;width:32px;height:32px}
-.cls .tag{position:absolute;top:12px;inset-inline-start:12px;background:#fff;color:var(--navy);font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.cls .tag{position:absolute;top:12px;inset-inline-start:12px;background:#fff;color:var(--navy);font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;white-space:nowrap}
 .cls .bd{padding:var(--s3);display:flex;flex-direction:column;gap:10px;flex:1}.cls h3{font-size:21px}.cls p{margin:0;color:var(--mut);font-size:15px}
 .cls ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px;font-weight:600}.cls li:before{content:"\2713";color:var(--teal);font-weight:800;margin-inline-end:8px}
 .cls .lnk{margin-top:auto;padding-top:10px;font-weight:800;color:var(--navy);text-decoration:none;min-height:44px;display:flex;align-items:center}
@@ -165,7 +165,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <section id="classes"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="clEy">Our classes</div><h2 data-i18n="clH">Pick the class that fits you</h2><p data-i18n="clP">Tell us your swimmer's age and we will suggest the right group.</p></div>
 <div class="age rv"><div><h3 data-i18n="ageH">How old is your swimmer?</h3><p id="ageNote" aria-live="polite"></p></div>
-<div class="pills" role="group" aria-label="Age"><button type="button" data-age="3-5" aria-pressed="false">3-5</button><button type="button" data-age="6-9" aria-pressed="false">6-9</button><button type="button" data-age="10-14" aria-pressed="false">10-14</button><button type="button" data-age="adult" aria-pressed="false" data-i18n="adult">Adult</button></div></div>
+<div class="pills" role="group" aria-label="Age"><button type="button" data-age="3-5" aria-pressed="false" data-i18n="ag1">3-5</button><button type="button" data-age="6-9" aria-pressed="false" data-i18n="ag2">6-9</button><button type="button" data-age="10-14" aria-pressed="false" data-i18n="ag3">10-14</button><button type="button" data-age="adult" aria-pressed="false" data-i18n="adult">Adult</button></div></div>
 <div class="grid4">
 <article class="cls rv" id="c-kids" data-kind="kids"><div class="ph"><img src="card-kids.webp" width="720" height="480" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><span class="tag" data-i18n="tKids">Group of 4 to 5</span></div><div class="bd"><h3 data-i18n="kH">Kids</h3><p data-i18n="kP">Group lessons that build water confidence, then technique.</p><ul><li data-i18n="k1">4 to 5 swimmers per group</li><li data-i18n="k2">Level program</li></ul><a class="lnk" data-wa="Kids" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
 <article class="cls rv" id="c-ladies" data-kind="adult"><div class="ph"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.6"/><path d="M12 13c-3 0-5 2-5.5 5L5 21h14l-1.5-3c-.5-3-2.5-5-5.5-5z"/></svg></span><span class="tag" data-i18n="tLad">Fri &amp; Sat, 7-10 AM</span></div><div class="bd"><h3 data-i18n="lH">Ladies</h3><p data-i18n="lP">Women-only sessions in the morning, in the same heated pool.</p><ul><li data-i18n="l1">Friday and Saturday, 7 to 10 AM</li><li data-i18n="l2">Level program</li></ul><a class="lnk" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
@@ -179,8 +179,8 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <section id="hours" class="alt"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="hrEy">Opening hours</div><h2 data-i18n="hrH">When to swim</h2></div>
 <div class="hrs">
-<div class="rv"><b data-i18n="h1b">Sunday to Thursday</b><span>4 PM - 11 PM</span><small data-i18n="h1s">Kids, semi-private and private</small></div>
-<div class="rv"><b data-i18n="h2b">Ladies, Fri &amp; Sat</b><span>7 AM - 10 AM</span><small data-i18n="h2s">Women-only sessions</small></div>
+<div class="rv"><b data-i18n="h1b">Sunday to Thursday</b><span data-i18n="h1t">4 PM – 11 PM</span><small data-i18n="h1s">Kids, semi-private and private</small></div>
+<div class="rv"><b data-i18n="h2b">Ladies, Fri &amp; Sat</b><span data-i18n="h2t">7 AM – 10 AM</span><small data-i18n="h2s">Women-only sessions</small></div>
 <div class="rv"><b data-i18n="h3b">Friday &amp; Saturday</b><span data-i18n="h3t">Mixed sessions</span><small data-i18n="h3s">Friday until 5 PM<br>Saturday 10 AM - 11 PM</small></div>
 </div></div></section>
 
@@ -214,7 +214,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div><img src="logo.webp" width="137" height="56" alt="Swim Egypt Academy" loading="lazy"><p style="margin:14px 0 0;max-width:280px" data-i18n="fAbout">Swimming lessons in a heated pool in Rehab, New Cairo.</p></div>
 <div><h3 data-i18n="fCt">Contact</h3><ul><li><a href="tel:+201068007852">01068007852</a></li><li><a href="https://wa.me/201068007852" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/swimegyptacademy" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/share/1DQQ3EbwLy/" rel="noopener">Facebook</a></li></ul></div>
 <div><h3 data-i18n="fLn">Explore</h3><ul><li><a href="#classes" data-i18n="nClasses">Classes</a></li><li><a href="#ladies" data-i18n="nLadies">Ladies</a></li><li><a href="#hours" data-i18n="nHours">Hours</a></li><li><a href="#faq" data-i18n="nFaq">FAQ</a></li></ul></div>
-</div><small>&copy; 2026 Swim Egypt Academy</small></div></footer>
+</div><small data-i18n="cp">&copy; 2026 Swim Egypt Academy</small></div></footer>
 <div class="sticky"><a class="btn btn-wa" data-wa="trial" href="https://wa.me/201068007852"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="stW">WhatsApp</span></a><a class="btn btn-nv" href="tel:+201068007852" data-i18n="stC">Call</a></div>
 <script src="app.js" defer></script>
 </body></html>
