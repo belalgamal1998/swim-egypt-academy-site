@@ -3,9 +3,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Swim Egypt Academy | Swimming lessons in Rehab, New Cairo</title>
 <meta name="description" content="Swim Egypt Academy: swimming lessons in a heated pool in Rehab, New Cairo. Small groups of 4 to 5, a level program and a monthly evaluation for every swimmer.">
-<meta property="og:title" content="Swim Egypt Academy"><meta property="og:description" content="Heated pool, small groups, monthly evaluations. Rehab, New Cairo."><meta property="og:image" content="hero-group.webp">
+<meta property="og:title" content="Swim Egypt Academy"><meta property="og:description" content="Heated pool, small groups, monthly evaluations. Rehab, New Cairo."><meta property="og:image" content="https://belalgamal1998.github.io/swim-egypt-academy-site/og.jpg">
+<meta property="og:image:secure_url" content="https://belalgamal1998.github.io/swim-egypt-academy-site/og.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="900"><meta property="og:image:height" content="472">
+<meta property="og:image:alt" content="A Swim Egypt Academy coach in the pool with four young swimmers">
+<meta name="twitter:image" content="https://belalgamal1998.github.io/swim-egypt-academy-site/og.jpg">
 <meta name="theme-color" content="#06294f">
-<link rel="icon" href="logo.webp" type="image/webp">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="canonical" href="https://belalgamal1998.github.io/swim-egypt-academy-site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://belalgamal1998.github.io/swim-egypt-academy-site/">
+<meta property="og:site_name" content="Swim Egypt Academy">
+<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Swim Egypt Academy">
+<meta name="twitter:description" content="Heated pool, small groups, monthly evaluations. Rehab, New Cairo.">
 <link rel="preload" href="plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:200 800;font-display:swap;src:url(plus-jakarta-sans-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -120,21 +133,37 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 /* reveal */
 .js .rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}.js .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.js .rv{opacity:1;transform:none}}
+/* how it works + gallery */
+.hiw{background:#fff}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s3)}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:var(--s4) var(--s3);box-shadow:var(--sh1)}
+.steps .n{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--cyan));color:#fff;font-weight:800;font-size:18px;margin:0 0 14px}
+.steps h3{font-size:19px;margin:0 0 8px}.steps p{margin:0;color:var(--mut);font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--s2)}
+.gal figure{margin:0;border-radius:var(--r2);overflow:hidden;box-shadow:var(--sh1);background:#dbe7f3}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{font-size:13px;color:var(--mut);padding:10px 12px;background:#fff}
+@media(max-width:980px){.gal{grid-template-columns:repeat(2,1fr)}.steps{gap:var(--s2)}}
+@media(max-width:640px){.gal{grid-template-columns:repeat(2,1fr);gap:var(--s1)}.gal figcaption{display:none}.steps{grid-template-columns:1fr}.steps li{padding:var(--s3)}}
 @media(max-width:980px){.grid4,.why .g{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}.inq,.branch{grid-template-columns:1fr}.pic{max-width:520px;transform:none}[dir=rtl] .pic{transform:none}.nav{display:none}.nav.open{display:flex;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);gap:4px;box-shadow:var(--sh2)}.nav.open a{padding:14px 4px}.burger{display:flex}.open{margin-inline-start:auto}.hd .book{display:none}}
-@media(max-width:640px){section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.open2{display:inline-flex}.hd .open{display:none}.top .wrap{justify-content:space-between}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
+@media(max-width:640px){section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.open2{display:inline-flex}.hd .open{display:none}.top .wrap{justify-content:center}.top .tel,.top .wa{display:none}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
 .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.sticky .btn{min-height:50px;padding:0 10px}}
-</style></head>
+</style><script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportsActivityLocation","@id":"https://belalgamal1998.github.io/swim-egypt-academy-site/#org","name":"Swim Egypt Academy","url":"https://belalgamal1998.github.io/swim-egypt-academy-site/","image":"https://belalgamal1998.github.io/swim-egypt-academy-site/og.jpg","logo":"https://belalgamal1998.github.io/swim-egypt-academy-site/logo.webp","description":"Swimming lessons in a heated pool in Rehab, New Cairo. Small groups of 4 to 5, a level program and a monthly evaluation for every swimmer.","telephone":"+201068007852","address":{"@type":"PostalAddress","streetAddress":"Rehab","addressLocality":"New Cairo","addressRegion":"Cairo","addressCountry":"EG"},"areaServed":{"@type":"City","name":"New Cairo"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"16:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:00","closes":"23:00"}],"sameAs":["https://www.instagram.com/swimegyptacademy","https://www.facebook.com/share/1DQQ3EbwLy/"]}
+</script>
+</head>
 <body>
 <a class="sr skip" href="#main" data-i18n="skip">Skip to content</a>
 <div class="top"><div class="wrap">
-<a href="tel:+201068007852">01068007852</a>
+<a class="tel" href="tel:+201068007852">01068007852</a>
 <span class="tx" data-i18n="topTx">Heated pool &middot; Rehab, New Cairo</span><span class="open2" id="open2" role="status"><i></i><span class="tt">&nbsp;</span></span>
-<a href="https://wa.me/201068007852" rel="noopener">WhatsApp</a>
+<a class="wa" href="https://wa.me/201068007852" rel="noopener">WhatsApp</a>
 </div></div>
 <header class="hd"><div class="wrap">
 <a class="logo" href="#top" aria-label="Swim Egypt Academy"><img src="logo.webp" width="147" height="60" alt="Swim Egypt Academy logo"></a>
 <nav class="nav" id="nav" aria-label="Main">
-<a href="#classes" data-i18n="nClasses">Classes</a><a href="#ladies" data-i18n="nLadies">Ladies</a><a href="#hours" data-i18n="nHours">Hours</a><a href="#faq" data-i18n="nFaq">FAQ</a><a href="#contact" data-i18n="nContact">Contact</a></nav>
+<a href="#classes" data-i18n="nClasses">Classes</a><a href="#ladies" data-i18n="nLadies">Ladies</a><a href="#hours" data-i18n="nHours">Hours</a><a href="#gallery" data-i18n="nGal">Gallery</a><a href="#faq" data-i18n="nFaq">FAQ</a><a href="#contact" data-i18n="nContact">Contact</a></nav>
 <span class="open" id="open"><i></i><span class="tt">&nbsp;</span></span>
 <button class="lang" id="lang" type="button" aria-label="AR, switch language to Arabic">AR</button>
 <a class="btn btn-nv book" href="#contact" data-wa="book" data-i18n="book">Book now</a>
@@ -162,6 +191,15 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div class="c rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 12l4.5 4.5L19 7"/></svg></div><h2 data-i18n="w4h">Monthly evaluation</h2><p data-i18n="w4p">A monthly evaluation decides when a swimmer moves up a level.</p></div>
 </div></div></section>
 
+<section id="how" class="hiw"><div class="wrap">
+<div class="sh rv"><div class="eyebrow" data-i18n="hiEy">How it works</div><h2 data-i18n="hiH">From first message to first length</h2><p data-i18n="hiP">Three simple steps, and a coach with you from the first session.</p></div>
+<ol class="steps">
+<li class="rv"><span class="n" aria-hidden="true">1</span><h3 data-i18n="st1h">Book a trial</h3><p data-i18n="st1p">Message us on WhatsApp and pick a time that suits you.</p></li>
+<li class="rv"><span class="n" aria-hidden="true">2</span><h3 data-i18n="st2h">Assessment in the water</h3><p data-i18n="st2p">In the first session the coach checks water comfort and basic skills.</p></li>
+<li class="rv"><span class="n" aria-hidden="true">3</span><h3 data-i18n="st3h">Level placement</h3><p data-i18n="st3p">We place the swimmer in the right group and level, then follow up with a monthly evaluation.</p></li>
+</ol>
+</div></section>
+
 <section id="classes"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="clEy">Our classes</div><h2 data-i18n="clH">Pick the class that fits you</h2><p data-i18n="clP">Tell us your swimmer's age and we will suggest the right group.</p></div>
 <div class="age rv"><div><h3 data-i18n="ageH">How old is your swimmer?</h3><p id="ageNote" aria-live="polite"></p></div>
@@ -175,6 +213,16 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 
 <!-- LADIES BLOCK: self-contained. Delete this whole section, the nav link, the footer link and the Ladies card to remove it. -->
 <section id="ladies" style="padding-top:0"><div class="wrap"><div class="banner rv"><div><div class="eyebrow" data-i18n="bEy">Ladies</div><h2 data-i18n="bH">Swimming lessons for women</h2><p data-i18n="bP">Ladies sessions run on Friday and Saturday, 7:00 to 10:00 AM, in a heated pool with clear levels and a monthly evaluation.</p></div><a class="btn btn-wh" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="bBtn">Book a ladies session</span></a></div></div></section>
+
+<section id="gallery"><div class="wrap">
+<div class="sh rv"><div class="eyebrow" data-i18n="gaEy">Gallery</div><h2 data-i18n="gaH">Inside the academy</h2><p data-i18n="gaP">Photos from our pool in Rehab.</p></div>
+<div class="gal rv">
+<figure><img src="group.webp" width="800" height="600" loading="lazy" alt="A coach in the pool with four young swimmers sitting on the pool edge"><figcaption data-i18n="g1">Coaches and swimmers</figcaption></figure>
+<figure><img src="coach-child.webp" width="800" height="600" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><figcaption data-i18n="g2">One to one in the water</figcaption></figure>
+<figure><img src="card-private.webp" width="720" height="480" loading="lazy" alt="The academy pool with lane ropes under a clear sky"><figcaption data-i18n="g3">Our heated pool</figcaption></figure>
+<figure><img src="sunset4.webp" width="800" height="600" loading="lazy" alt="A young swimmer in a cap and goggles at sunset"><figcaption data-i18n="g4">Evening sessions</figcaption></figure>
+</div>
+</div></section>
 
 <section id="hours" class="alt"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="hrEy">Opening hours</div><h2 data-i18n="hrH">When to swim</h2></div>
@@ -213,7 +261,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <footer><div class="wrap"><div class="f">
 <div><img src="logo.webp" width="137" height="56" alt="Swim Egypt Academy" loading="lazy"><p style="margin:14px 0 0;max-width:280px" data-i18n="fAbout">Swimming lessons in a heated pool in Rehab, New Cairo.</p></div>
 <div><h3 data-i18n="fCt">Contact</h3><ul><li><a href="tel:+201068007852">01068007852</a></li><li><a href="https://wa.me/201068007852" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/swimegyptacademy" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/share/1DQQ3EbwLy/" rel="noopener">Facebook</a></li></ul></div>
-<div><h3 data-i18n="fLn">Explore</h3><ul><li><a href="#classes" data-i18n="nClasses">Classes</a></li><li><a href="#ladies" data-i18n="nLadies">Ladies</a></li><li><a href="#hours" data-i18n="nHours">Hours</a></li><li><a href="#faq" data-i18n="nFaq">FAQ</a></li></ul></div>
+<div><h3 data-i18n="fLn">Explore</h3><ul><li><a href="#classes" data-i18n="nClasses">Classes</a></li><li><a href="#ladies" data-i18n="nLadies">Ladies</a></li><li><a href="#gallery" data-i18n="nGal">Gallery</a></li><li><a href="#hours" data-i18n="nHours">Hours</a></li><li><a href="#faq" data-i18n="nFaq">FAQ</a></li></ul></div>
 </div><small data-i18n="cp">&copy; 2026 Swim Egypt Academy</small></div></footer>
 <div class="sticky"><a class="btn btn-wa" data-wa="trial" href="https://wa.me/201068007852"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="stW">WhatsApp</span></a><a class="btn btn-nv" href="tel:+201068007852" data-i18n="stC">Call</a></div>
 <script src="app.js" defer></script>
