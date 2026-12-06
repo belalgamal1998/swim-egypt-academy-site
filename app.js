@@ -36,8 +36,8 @@ fAbout:'دروس سباحة في مسبح مُدفأ في الرحاب، الق�
 days:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'],ladiesShort:'سيدات ٧–١٠ ص · ',openNow:'الحصص شغالة الآن',closed:'لا حصص الآن',until:'حتى',opens:'الحصة القادمة:',today:'اليوم',tomorrow:'غدًا',
 fitKids:'الأنسب: مجموعة الأطفال. راسلنا ونضع السباح في المستوى المناسب.',fitAd:'الأنسب: السيدات أو الخاص. راسلنا ونحدد الوقت المناسب.',
 msgTrial:'مرحبًا، أريد حجز حصة تجريبية',msgFor:' لسباح عمره ',msgYo:' سنوات',msgAdult:'بالغ',msgClass:' (حصة {c})',msgEnd:'.',langBtn:'EN',langLbl:'EN, switch language to English'}};
-var lang='en',age='',cls='';
-try{var sv=localStorage.getItem('lang');if(sv==='ar')lang='ar'}catch(e){}
+var lang=(window.__PAGE_LANG==='ar')?'ar':'en',age='',cls='';
+try{if(window.__PAGE_LANG!=='ar'){var sv=localStorage.getItem('lang');if(sv==='ar')lang='ar'}}catch(e){}
 var DAYS_HRS=[[16,23],[16,23],[16,23],[16,23],[16,23],[7,17],[7,23]];
 function arD(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]})}
 function fmt(h){var s=h>=12?(lang==='ar'?'م':'PM'):(lang==='ar'?'ص':'AM');var x=h%12||12;return (lang==='ar'?arD(x):x)+' '+s}
@@ -69,7 +69,7 @@ function note(){var t=T[lang],n=$('#ageNote');$$('.cls').forEach(function(c){c.c
  n.textContent=age==='adult'?t.fitAd:t.fitKids}
 $$('.pills button[data-age]').forEach(function(b){b.addEventListener('click',function(){var v=b.getAttribute('data-age');age=(age===v)?'':v;
  $$('.pills button').forEach(function(x){x.setAttribute('aria-pressed',String(x.getAttribute('data-age')===age&&age!==''))});note();waLinks()})});
-$('#lang').addEventListener('click',function(){lang=lang==='en'?'ar':'en';try{localStorage.setItem('lang',lang)}catch(e){}apply()});
+$('#lang').addEventListener('click',function(){var next=lang==='en'?'ar':'en';try{localStorage.setItem('lang',next)}catch(e){}location.href=(window.__PAGE_LANG==='ar')?'../':'ar/';});
 var nav=$('#nav'),bg=$('#burger');bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',String(o))});
 $$('#nav a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');bg.setAttribute('aria-expanded','false')})});
 $('#f').addEventListener('submit',function(e){e.preventDefault();var t=T[lang],n=$('#fn').value.trim(),a=$('#fa').value.replace(/\D/g,''),c=$('#fc').value,m=t.msgTrial;
@@ -84,7 +84,7 @@ if(vs){var startVid=function(){
  if(navigator.connection&&navigator.connection.saveData) return;
  if(innerWidth<640) return;
  var v=document.createElement('video');v.className='bg hero-vid';v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;
- v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.setAttribute('tabindex','-1');v.preload='auto';v.poster='pool-d.webp';v.src=vs;
+ v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.setAttribute('tabindex','-1');v.preload='auto';v.poster=(window.__PAGE_LANG==='ar'?'../':'')+'pool-d.webp';v.src=vs;
  v.addEventListener('playing',function(){v.classList.add('on')},{once:true});
  var pic=hero.querySelector('picture');if(pic)pic.after(v);else hero.insertBefore(v,hero.firstChild);
  var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});
