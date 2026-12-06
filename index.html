@@ -166,6 +166,21 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .tst blockquote span{color:var(--mut)}
 @media(max-width:980px){.tst{grid-template-columns:1fr}}
 [hidden]{display:none!important}
+.incl{max-width:860px;margin:var(--s4) auto 0}
+.acc{border:1px solid var(--line);border-radius:var(--r2);background:#fff;box-shadow:var(--sh1);padding:6px 18px}
+.acc summary{cursor:pointer;font-weight:800;font-size:18px;color:var(--navy);padding:12px 0;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:after{content:"+";float:inline-end;font-size:22px;line-height:1;color:var(--teal)}
+.acc[open] summary:after{content:"\2013"}
+.inclist{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:12px}
+.inclist li{display:grid;gap:4px;padding-top:12px;border-top:1px solid var(--line)}
+.inclist b{font-size:15px;color:var(--ink)}
+.inclist span{font-size:15px;color:var(--mut);line-height:1.55}
+.lprice{margin:10px 0 0;font-size:13px;font-weight:700;color:var(--teal)}
+.hrsnote{margin:var(--s4) auto 0;max-width:640px;text-align:center;font-size:16px;font-weight:700;color:var(--navy)}
+.upd{margin:8px auto 0;text-align:center;font-size:13px;color:var(--mut)}
+a.badge{text-decoration:none;color:var(--ink)}
+a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
 /* hero video */
 .hero-vid{opacity:0;transition:opacity .9s ease}.hero-vid.on{opacity:1}
 /* from the pool */
@@ -250,7 +265,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div class="chips"><b data-i18n="c1">Heated pool</b><b data-i18n="c2">Groups of 4 to 5</b><b data-i18n="c3">Level program</b><b data-i18n="c4">Monthly evaluation</b></div>
 </div>
 <figure class="pic" style="margin:0"><img src="hero-pair.webp" width="960" height="720" alt="A coach and a young swimmer smiling together in the pool">
-<div class="badge"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><span data-i18n="rate">5.0 on Google</span><small data-i18n="rate2">13 reviews &middot; Verified page</small></span></div></figure>
+<a class="badge" href="https://maps.app.goo.gl/w6vbU1pmBkUf3qi3A" target="_blank" rel="noopener"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><span data-i18n="rate">5.0 on Google</span><small data-i18n="rate2">13 reviews &middot; Verified page</small></span></a></figure>
 </div></section>
 
 <section class="why" aria-label="Why Swim Egypt"><div class="wrap"><div class="g">
@@ -275,9 +290,19 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div class="pills" role="group" aria-label="Age"><button type="button" data-age="3-5" aria-pressed="false" data-i18n="ag1">3-5</button><button type="button" data-age="6-9" aria-pressed="false" data-i18n="ag2">6-9</button><button type="button" data-age="10-14" aria-pressed="false" data-i18n="ag3">10-14</button><button type="button" data-age="adult" aria-pressed="false" data-i18n="adult">Adult</button></div></div>
 <div class="grid4">
 <article class="cls rv" id="c-kids" data-kind="kids"><div class="ph"><img src="card-kids.webp" width="720" height="480" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><span class="tag" data-i18n="tKids">Group of 4 to 5</span></div><div class="bd"><h3 data-i18n="kH">Kids</h3><div class="pr"><span data-i18n="prK">1,400</span> <span data-i18n="permo">EGP / month</span></div><p data-i18n="kP">Group lessons that build water confidence, then technique.</p><ul><li data-i18n="k1">4 to 5 swimmers per group</li><li data-i18n="k2">Level program</li></ul><a class="lnk" data-wa="Kids" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
-<article class="cls rv" id="c-ladies" data-kind="adult"><div class="ph"><img src="ladies-card.webp" width="720" height="480" loading="lazy" alt="Two women in the academy pool"><span class="tag" data-i18n="tLad">Fri &amp; Sat, 7-10 AM</span></div><div class="bd"><h3 data-i18n="lH">Ladies</h3><p data-i18n="lP">Women-only sessions in the morning, in the same heated pool.</p><ul><li data-i18n="l1">Friday and Saturday, 7 to 10 AM</li><li data-i18n="l2">Level program</li></ul><a class="lnk" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
+<article class="cls rv" id="c-ladies" data-kind="adult"><div class="ph"><img src="ladies-card.webp" width="720" height="480" loading="lazy" alt="Two women in the academy pool"><span class="tag" data-i18n="tLad">Fri &amp; Sat, 7-10 AM</span></div><div class="bd"><h3 data-i18n="lH">Ladies</h3><div class="pr"><span data-i18n="prLad">From 1,400</span> <span data-i18n="permo">EGP / month</span></div><p data-i18n="lP">Women-only sessions in the morning, in the same heated pool.</p><ul><li data-i18n="l1">Friday and Saturday, 7 to 10 AM</li><li data-i18n="l2">Level program</li></ul><a class="lnk" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
 <article class="cls rv" id="c-semi" data-kind="kids"><div class="ph"><img src="card-semi.webp" width="720" height="480" loading="lazy" alt="A young swimmer in goggles smiling in the pool at sunset"><span class="tag" data-i18n="tSemi">2 swimmers</span></div><div class="bd"><h3 data-i18n="sH">Semi-private</h3><div class="pr"><span data-i18n="prS">2,200</span> <span data-i18n="permo">EGP / month</span></div><p data-i18n="sP">A class of two, so the coach can focus on each swimmer.</p><ul><li data-i18n="s1">Only 2 swimmers</li><li data-i18n="s2">Faster progress</li></ul><a class="lnk" data-wa="Semi-private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
 <article class="cls rv" id="c-private" data-kind="adult"><div class="ph"><img src="card-coach.webp" width="720" height="480" loading="lazy" alt="A Swim Egypt Academy coach at the pool"><span class="tag" data-i18n="tPriv">1 swimmer</span></div><div class="bd"><h3 data-i18n="pH">Private</h3><div class="pr"><span data-i18n="prP">3,500</span> <span data-i18n="permo">EGP / month</span></div><p data-i18n="pP">One swimmer, one coach, at a time that suits you.</p><ul><li data-i18n="p1">Fully focused sessions</li><li data-i18n="p2">Kids and adults</li></ul><a class="lnk" data-wa="Private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
+</div>
+<div class="incl rv">
+<details class="acc" open><summary data-i18n="incH">What&#39;s included</summary>
+<ul class="inclist">
+<li><b data-i18n="inc1t">8 classes per calendar month</b><span data-i18n="inc1p">Your package covers 8 classes in the calendar month, not 4 weeks.</span></li>
+<li><b data-i18n="inc2t">Session length</b><span data-i18n="inc2p">Sessions run for 60 minutes from age 3. Younger swimmers have shorter sessions.</span></li>
+<li><b data-i18n="inc3t">Absences</b><span data-i18n="inc3p">One excused absence (notice or illness) per month is free: the class is not counted. Any further absence is counted from your 8. Absence without notice is not made up. A made-up class is counted from your 8.</span></li>
+<li><b data-i18n="inc4t">Start and end</b><span data-i18n="inc4p">Your subscription starts and ends with the calendar month. If you start mid-month, you get the remaining classes at a proportional price.</span></li>
+</ul>
+</details>
 </div>
 <div class="notes rv"><span data-i18n="ntFlex">Flexible scheduling: we'll find a slot that fits you</span><span data-i18n="ntSib">Sibling discount available</span></div>
 </div></section>
@@ -336,7 +361,10 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div class="rv"><b data-i18n="h1b">Sunday to Thursday</b><span data-i18n="h1t">4 PM – 11 PM</span><small data-i18n="h1s">Kids, semi-private and private</small></div>
 <div class="rv"><b data-i18n="h2b">Ladies, Fri &amp; Sat</b><span data-i18n="h2t">7 AM – 10 AM</span><small data-i18n="h2s">Women-only sessions</small></div>
 <div class="rv"><b data-i18n="h3b">Friday &amp; Saturday</b><span data-i18n="h3t">Mixed sessions</span><small data-i18n="h3s">Friday until 5 PM<br>Saturday 10 AM - 11 PM</small></div>
-</div></div></section>
+</div>
+<p class="hrsnote rv" data-i18n="hrsNote">Class times are confirmed on WhatsApp — message us to lock your slot</p>
+<p class="upd" data-i18n="updNote">Content last updated: 6 December 2026</p>
+</div></section>
 
 <section id="branch"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="brEy">Our branch</div><h2 data-i18n="brH">Find us in Rehab</h2><p data-i18n="brP">Come and see the pool before you book.</p></div>
@@ -355,6 +383,9 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <details class="rv"><summary data-i18n="q3">What should we bring?</summary><p data-i18n="a3">A swimsuit, a swim cap, goggles and a towel.</p></details>
 <details class="rv"><summary data-i18n="q4">How do levels and evaluations work?</summary><p data-i18n="a4">Every swimmer follows our level program. Each month there is an evaluation, and it decides when a swimmer moves up to the next level.</p></details>
 <details class="rv"><summary data-i18n="q5">How do I book?</summary><p data-i18n="a5">Tap any WhatsApp button. Your message is ready, you only press send.</p></details>
+<details class="rv"><summary data-i18n="q6">How long is a session?</summary><p data-i18n="a6">Sessions run for 60 minutes from age 3. Younger swimmers have shorter sessions.</p></details>
+<details class="rv"><summary data-i18n="q7">How does the subscription work?</summary><p data-i18n="a7">A package covers 8 classes in the calendar month, and the subscription starts and ends with the month. If you start mid-month, you get the remaining classes at a proportional price. For payment details, message us on WhatsApp.</p></details>
+<details class="rv"><summary data-i18n="q8">What if we miss a class?</summary><p data-i18n="a8">One excused absence (notice or illness) per month is free: the class is not counted. Any further absence is counted from your 8. Absence without notice is not made up. A made-up class is counted from your 8.</p></details>
 </div></div></section>
 
 <section id="contact"><div class="wrap"><div class="inq rv">
