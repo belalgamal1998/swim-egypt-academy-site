@@ -27,7 +27,7 @@
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:100 900;font-display:swap;src:url(../noto-kufi-arabic-arabic-wght-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
 :root{--navy:#06294f;--deep:#041d38;--teal:#0b7285;--cyan:#22c3d6;--red:#f5273c;--wa:#25d366;--bg:#f5f8fc;--ink:#0a2540;--mut:#41566e;--line:#e3eaf2;
 --s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:72px;--r1:14px;--r2:22px;--r3:30px;--sh1:0 2px 8px rgba(6,41,79,.06);--sh2:0 14px 34px rgba(6,41,79,.12);
---f:"Plus Jakarta Sans","Noto Kufi Arabic",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+--f:"Cairo","Plus Jakarta Sans","Noto Kufi Arabic",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;font-family:var(--f);color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-text-size-adjust:100%}
 a{color:inherit}img{max-width:100%}svg{display:block}
@@ -181,9 +181,19 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .upd{margin:8px auto 0;text-align:center;font-size:13px;color:var(--mut)}
 a.badge{text-decoration:none;color:var(--ink)}
 a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
-.steps.jr{grid-template-columns:repeat(4,1fr)}
-@media(max-width:980px){.steps.jr{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:640px){.steps.jr{grid-template-columns:1fr}}
+.lv{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s2)}
+.lvc{display:grid;grid-template-columns:auto 1fr;gap:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:18px 20px;box-shadow:var(--sh1)}
+.lvn{font:800 30px/1 var(--f);color:var(--teal);min-width:34px}
+.lvb h3{margin:0;font-size:18px;color:var(--navy)}
+.lvs{margin:4px 0 10px;font-size:13px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--teal)}
+.lvb ul{margin:0 0 12px;padding-inline-start:18px;display:grid;gap:6px}
+.lvb li{font-size:15px;color:var(--mut);line-height:1.5}
+.lvr{display:grid;gap:2px;margin:0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.lvr b{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy)}
+@media(max-width:980px){.lv{grid-template-columns:1fr}}
+@media(max-width:640px){.lvc{padding:14px 16px;gap:12px}.lvn{font-size:24px;min-width:28px}.lvb h3{font-size:16px}.lvb li{font-size:14px}}
+.hrsg{margin:var(--s4) 0 var(--s2);font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal)}
+@media(max-width:980px){body{padding-bottom:86px}}
 /* hero video */
 .hero-vid{opacity:0;transition:opacity .9s ease}.hero-vid.on{opacity:1}
 /* from the pool */
@@ -233,12 +243,83 @@ a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
 @media(max-width:980px){.grid4,.why .g{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}.inq,.branch{grid-template-columns:1fr}.pic{max-width:520px;transform:none}[dir=rtl] .pic{transform:none}.nav{display:none}.nav.open{display:flex;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);gap:4px;box-shadow:var(--sh2)}.nav.open a{padding:14px 4px}.burger{display:flex}.open{margin-inline-start:auto}.hd .book{display:none}}
 @media(max-width:980px){[dir=rtl] .hd .wrap{flex-direction:row-reverse}}
 @media(max-width:640px){[dir=rtl] p,[dir=rtl] li,[dir=rtl] small,[dir=rtl] .c p,[dir=rtl] .inclist span{line-height:1.85}[dir=rtl] .btn,[dir=rtl] .lnk,[dir=rtl] summary{min-height:44px}}
+@media(max-width:640px){main{display:flex;flex-direction:column}
+#top{order:1}.why{order:2}#why{order:2}#classes{order:3}#hours{order:4}#journey{order:5}#how{order:6}#ladies{order:7}#coaches{order:8}#gallery{order:9}#pool{order:10}#safety{order:11}#branch{order:12}#faq{order:13}#contact{order:14}}
 @media(max-width:640px){.hero .wrap{padding-top:22px;gap:var(--s3)}.hero .chips{display:none}.hero .lead{font-size:16px;margin-bottom:14px}.hero h1{margin:10px 0 12px}.hero .pic{max-width:340px}section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.open2{display:inline-flex}.hd .open{display:none}.top .wrap{justify-content:center}.top .tel,.top .wa{display:none}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
 .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.sticky .btn{min-height:50px;padding:0 10px}}
+section.jrA{position:relative;overflow:hidden;color:#E8F2F8;background:radial-gradient(900px 420px at 12% -8%,rgba(34,195,214,.26),transparent 62%),radial-gradient(760px 380px at 88% 108%,rgba(11,114,133,.30),transparent 60%),linear-gradient(180deg,#062539 0%,#04182A 100%)}
+.jrA:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='70' viewBox='0 0 140 70'%3E%3Cpath d='M0 35c23-16 47 16 70 0s47-16 70 0' fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.2'/%3E%3C/svg%3E");background-size:140px 70px}
+.jrA .wrap{position:relative;z-index:1}
+.jrA .eyebrow{color:#7FE3D2}
+.jrA .sh h2{color:#fff}
+.jrA .sh p{color:#B9D2E0}
+.jrA .railwrap{overflow-x:auto;overflow-y:hidden;padding:8px 2px 12px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.jrA .railwrap::-webkit-scrollbar{display:none}
+.jrA .rail{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;min-width:100%}
+.jrA .rail:before{content:"";position:absolute;left:3%;right:3%;top:36px;height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(34,195,214,.55),rgba(255,255,255,.04))}
+.jrA .stp{position:relative;z-index:1;background:none;border:0;padding:0;display:grid;justify-items:center;gap:10px;cursor:pointer;font-family:inherit;min-width:0}
+.jrA .stp-b{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font:800 20px/1 var(--f);color:#062A38;border:3px solid rgba(255,255,255,.20);box-shadow:0 10px 24px rgba(0,0,0,.30),inset 0 -4px 8px rgba(0,0,0,.14);transition:transform .18s,box-shadow .18s}
+.jrA .stp-t{font-size:12px;font-weight:700;line-height:1.25;text-align:center;color:#BFD6E4;transition:color .18s}
+.jrA .stp.is-on .stp-t{color:#fff}
+.jrA .stp.is-on .stp-b{transform:translateY(-3px) scale(1.06);box-shadow:0 0 0 6px rgba(34,195,214,.20),0 12px 28px rgba(0,0,0,.36)}
+.jrA .stp:hover .stp-b{transform:translateY(-2px)}
+.jrA .panels{margin-top:20px}
+.jrA .stepper.js .pnl{display:none}
+.jrA .stepper.js .pnl.is-on{display:block}
+.jrA .pnl{background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:26px 28px;box-shadow:0 22px 50px rgba(0,0,0,.22)}
+.jrA .pnl-h{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.jrA .pnl-b{width:46px;height:46px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;font:800 18px/1 var(--f);color:#062A38;border:3px solid rgba(255,255,255,.20)}
+.jrA .pnl-h h3{margin:0;font-size:22px;color:#fff}
+.jrA .lvs{margin:4px 0 0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#7FE3D2}
+.jrA .chips{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.jrA .chips li{font-size:14.5px;line-height:1.35;padding:10px 15px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);color:#DFEDF5}
+.jrA .lvr{margin:0;padding-top:14px;border-top:1px solid rgba(255,255,255,.16);display:grid;gap:4px;font-size:14px;color:#B9D2E0}
+.jrA .lvr b{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#7FE3D2}
+.jrA .stp[data-lv="0"] .stp-b,.jrA .pnl[data-lv="0"] .pnl-b{background:linear-gradient(160deg,#B6F2E3,#2E9E8F)}
+.jrA .stp[data-lv="1"] .stp-b,.jrA .pnl[data-lv="1"] .pnl-b{background:linear-gradient(160deg,#A6EEF0,#1FA9B8)}
+.jrA .stp[data-lv="2"] .stp-b,.jrA .pnl[data-lv="2"] .pnl-b{background:linear-gradient(160deg,#9AE7F6,#1E93C9)}
+.jrA .stp[data-lv="3"] .stp-b,.jrA .pnl[data-lv="3"] .pnl-b{background:linear-gradient(160deg,#93DBF7,#2277CE)}
+.jrA .stp[data-lv="4"] .stp-b,.jrA .pnl[data-lv="4"] .pnl-b{background:linear-gradient(160deg,#9DCDF8,#2A5FC0)}
+.jrA .stp[data-lv="5"] .stp-b,.jrA .pnl[data-lv="5"] .pnl-b{background:linear-gradient(160deg,#ABC1F4,#3B49B0)}
+.jrA .stp[data-lv="6"] .stp-b,.jrA .pnl[data-lv="6"] .pnl-b{background:linear-gradient(160deg,#C4BAF3,#5A3FA6)}
+.jrA .stp[data-lv="7"] .stp-b,.jrA .pnl[data-lv="7"] .pnl-b{background:linear-gradient(160deg,#FBD98A,#D9902A)}
+@media(max-width:640px){
+.jrA .rail{grid-auto-columns:78px;gap:2px}
+.jrA .rail:before{top:33px}
+.jrA .stp-b{width:50px;height:50px;font-size:18px}
+.jrA .stp-t{font-size:11px}
+.jrA .panels{margin-top:14px}
+.jrA .pnl{padding:20px 18px;border-radius:18px}
+.jrA .pnl-h h3{font-size:19px}
+.jrA .pnl-b{width:40px;height:40px;font-size:16px}
+.jrA .chips{gap:8px}
+.jrA .chips li{font-size:14px;padding:9px 13px}
+}/* ===== visual polish layer ===== */
+section{padding:clamp(60px,7.5vw,100px) 0}
+.sh{max-width:720px;margin:0 auto clamp(30px,4.2vw,54px)}
+.sh h2{font-size:clamp(30px,4.2vw,44px);line-height:1.05;margin:12px 0 14px;letter-spacing:-.025em}
+.sh p{font-size:clamp(16px,1.55vw,18px);line-height:1.6;max-width:58ch;margin-inline:auto}
+.sh .eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.16em}
+.sh .eyebrow:before,.sh .eyebrow:after{content:"";width:26px;height:1px;background:currentColor;opacity:.38}
+[dir=rtl] .sh .eyebrow{letter-spacing:0}
+.why .c,.steps li,.hrs>div,.faq details,.acc,.tst blockquote{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.why .c:hover,.steps li:hover{transform:translateY(-3px);box-shadow:var(--sh2)}
+.faq details,.tm{border-radius:var(--r2)}
+.cls h3,.age h3,.steps h3,.bcard h3{letter-spacing:-.015em}
+.btn{box-shadow:0 8px 20px rgba(6,41,79,.14)}
+.gal figure,.co,.map{border:1px solid var(--line)}
+.gal img,.co img{transition:transform .5s ease}
+.gal figure:hover img,.co:hover img{transform:scale(1.03)}
+.why .ico{box-shadow:inset 0 0 0 1px rgba(34,195,214,.25)}
+@media(max-width:640px){
+.jrA .railwrap{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 30px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 10px,#000 calc(100% - 30px),transparent 100%)}
+[dir=rtl] .jrA .railwrap{-webkit-mask-image:linear-gradient(270deg,transparent 0,#000 10px,#000 calc(100% - 30px),transparent 100%);mask-image:linear-gradient(270deg,transparent 0,#000 10px,#000 calc(100% - 30px),transparent 100%)}
+.sh p{font-size:16.5px}
+}
 </style><script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SportsActivityLocation","@id":"https://belalgamal1998.github.io/swim-egypt-academy-site/#org","name":"Swim Egypt Academy","url":"https://belalgamal1998.github.io/swim-egypt-academy-site/","image":"https://belalgamal1998.github.io/swim-egypt-academy-site/og.jpg","logo":"https://belalgamal1998.github.io/swim-egypt-academy-site/logo.webp","description":"Swimming lessons in a heated pool in Rehab, New Cairo. Small groups of 4 to 5, a level program and a monthly evaluation for every swimmer.","telephone":"+201068007852","address":{"@type":"PostalAddress","streetAddress":"Rehab","addressLocality":"New Cairo","addressRegion":"Cairo","addressCountry":"EG"},"areaServed":{"@type":"City","name":"New Cairo"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Monday","Tuesday","Wednesday","Thursday"],"opens":"16:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:00","closes":"23:00"}],"sameAs":["https://www.instagram.com/swimegyptacademy","https://www.facebook.com/share/1DQQ3EbwLy/"]}
 </script>
-</head>
+<style>@font-face{font-family:"Cairo";font-style:normal;font-weight:400 800;font-display:swap;src:url(../cairo-arabic.woff2) format("woff2")}</style></head>
 <body>
 <a class="sr skip" href="#main" data-i18n="skip">تخطَّ إلى المحتوى</a>
 <div class="top"><div class="wrap">
@@ -288,15 +369,7 @@ a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
 </ol><figure class="lad-img rv"><img src="../how-edge.webp" width="800" height="600" loading="lazy" alt="A young swimmer standing at the pool edge, ready to get in"></figure></div>
 </div></section>
 
-<section id="journey" class="hiw"><div class="wrap">
-<div class="sh rv"><div class="eyebrow" data-i18n="jrEy">المستويات</div><h2 data-i18n="jrH">رحلة السباح</h2><p data-i18n="jrP">كل مستوى فيه ٤ مهارات. كل شهر المدرب بيقيّم كل مهارة من ١ لـ٥، والأكاديمية هي اللي بتقرر الترقية.</p></div>
-<ol class="steps jr">
-<li class="rv"><span class="n" aria-hidden="true">1</span><h3 data-i18n="jr1h">تقييم أول حصة</h3><p data-i18n="jr1p">في أول حصة المدرب بيشوف راحة السباح في المية ومهاراته الأساسية.</p></li>
-<li class="rv"><span class="n" aria-hidden="true">2</span><h3 data-i18n="jr2h">تحديد المستوى</h3><p data-i18n="jr2p">السباح بيبدأ من المستوى اللي يناسبه.</p></li>
-<li class="rv"><span class="n" aria-hidden="true">3</span><h3 data-i18n="jr3h">التقييم الشهري</h3><p data-i18n="jr3p">كل مهارة بتتقيّم من ١ لـ٥ في آخر الشهر.</p></li>
-<li class="rv"><span class="n" aria-hidden="true">4</span><h3 data-i18n="jr4h">الترقية</h3><p data-i18n="jr4p">الترقية قرار الأكاديمية لما مهارات المستوى تتحقق.</p></li>
-</ol>
-</div></section>
+<section id="journey" class="alt jrA"><div class="wrap"><div class="sh rv"><div class="eyebrow" data-i18n="jrEy">المستويات</div><h2 data-i18n="jrH">رحلة السباح</h2><p data-i18n="jrP">كل مستوى فيه أربع مهارات ومعايير جاهزية خاصة بيه. التقدم بيعتمد على إتقان المهارات وتقييم المدرب.</p></div><div class="stepper rv"><div class="railwrap"><div class="rail" role="tablist" aria-label="Levels"><button class="stp is-on" type="button" role="tab" aria-selected="true" data-lv="0"><span class="stp-b" aria-hidden="true">0</span><span class="stp-t" data-i18n="l0t">قبل المستوى</span></button><button class="stp" type="button" role="tab" aria-selected="false" data-lv="1"><span class="stp-b" aria-hidden="true">1</span><span class="stp-t" data-i18n="l1t">المستوى ١</span></button><button class="stp" type="button" role="tab" aria-selected="false" data-lv="2"><span class="stp-b" aria-hidden="true">2</span><span class="stp-t" data-i18n="l2t">المستوى ٢</span></button><button class="stp" type="button" role="tab" aria-selected="false" data-lv="3"><span class="stp-b" aria-hidden="true">3</span><span class="stp-t" data-i18n="l3t">المستوى ٣</span></button><button class="stp" type="button" role="tab" aria-selected="false" data-lv="4"><span class="stp-b" aria-hidden="true">4</span><span class="stp-t" data-i18n="l4t">المستوى ٤</span></button><button class="stp" type="button" role="tab" aria-selected="false" data-lv="5"><span class="stp-b" aria-hidden="true">5</span><span class="stp-t" data-i18n="l5t">المستوى ٥</span></button><button class="stp" type="button" role="tab" aria-selected="false" data-lv="6"><span class="stp-b" aria-hidden="true">6</span><span class="stp-t" data-i18n="l6t">المستوى ٦</span></button><button class="stp" type="button" role="tab" aria-selected="false" data-lv="7"><span class="stp-b" aria-hidden="true">7</span><span class="stp-t" data-i18n="l7t">المستوى ٧</span></button></div></div><div class="panels"><article class="pnl is-on" data-lv="0" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">0</span><div><h3 data-i18n="l0t">قبل المستوى</h3><p class="lvs" data-i18n="l0s">الثقة في الماء</p></div></div><ul class="chips"><li data-i18n="l0k0">يدخل ويطلع من الماء بمساعدة</li><li data-i18n="l0k1">يحس إنه مرتاح لما الماء يلمس وشه</li><li data-i18n="l0k2">يحط وشه في الماء وينفخ فقاعات</li><li data-i18n="l0k3">يتبع تعليمات بسيطة من المدرب</li></ul><p class="lvr"><b data-i18n="l0l">جاهز للانتقال</b><span data-i18n="l0r">يعمل المهارات دي براحة مع مساعدة المدرب.</span></p></article><article class="pnl" data-lv="1" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">1</span><div><h3 data-i18n="l1t">المستوى ١</h3><p class="lvs" data-i18n="l1s">الطفو والتوازن</p></div></div><ul class="chips"><li data-i18n="l1k0">يتدرب على الطفو على البطن والظهر</li><li data-i18n="l1k1">يحافظ على وضع جسم متوازن</li><li data-i18n="l1k2">يقلل المساعدة في الطفو بالتدريج</li><li data-i18n="l1k3">يرجع من الطفو للوقوف</li></ul><p class="lvr"><b data-i18n="l1l">جاهز للانتقال</b><span data-i18n="l1r">يعمل طفو مسيطر عليه على البطن والظهر ويرجع للوقوف.</span></p></article><article class="pnl" data-lv="2" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">2</span><div><h3 data-i18n="l2t">المستوى ٢</h3><p class="lvs" data-i18n="l2s">الرجلين ودخول الماء</p></div></div><ul class="chips"><li data-i18n="l2k0">ضربات رجل أمامية وخلفية</li><li data-i18n="l2k1">انزلاق ودفع من الحائط بوضع مستقيم</li><li data-i18n="l2k2">ينط في الماء بثقة تحت إشراف المدرب</li><li data-i18n="l2k3">يرجع لسطح الماء ويمسك حرف المسبح</li></ul><p class="lvr"><b data-i18n="l2l">جاهز للانتقال</b><span data-i18n="l2r">يعمل ضربات مسيطر عليها وتسلسل نطة ورجوع تحت الإشراف.</span></p></article><article class="pnl" data-lv="3" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">3</span><div><h3 data-i18n="l3t">المستوى ٣</h3><p class="lvs" data-i18n="l3s">حركة الإيد والتنفس</p></div></div><ul class="chips"><li data-i18n="l3k0">يتعلم حركة إيد الزحف على البطن والظهر</li><li data-i18n="l3k1">يتدرب على التنفس الجانبي في الزحف</li><li data-i18n="l3k2">ينسّق بين الإيد والضربات المستمرة</li><li data-i18n="l3k3">يبني إيقاع من خلال تدريبات سباحة قصيرة</li></ul><p class="lvr"><b data-i18n="l3l">جاهز للانتقال</b><span data-i18n="l3r">ينسّق حركة الإيد مع الضربات، مع تنفس جانبي في الزحف.</span></p></article><article class="pnl" data-lv="4" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">4</span><div><h3 data-i18n="l4t">المستوى ٤</h3><p class="lvs" data-i18n="l4s">تنسيق السبحة كاملة</p></div></div><ul class="chips"><li data-i18n="l4k0">يسبح زحف على البطن والظهر بشكل كامل</li><li data-i18n="l4k1">يحافظ على تنفس منتظم ووضع جسم مستقيم</li><li data-i18n="l4k2">يبني إيقاع سباحة ثابت ومستمر</li><li data-i18n="l4k3">يتقدم بالتدريج ناحية ٢٥ متر في كل سبحة</li></ul><p class="lvr"><b data-i18n="l4l">جاهز للانتقال</b><span data-i18n="l4r">يسبح ٢٥ متر زحف و٢٥ متر ظهر بتنسيق ثابت.</span></p></article><article class="pnl" data-lv="5" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">5</span><div><h3 data-i18n="l5t">المستوى ٥</h3><p class="lvs" data-i18n="l5s">أساسيات الصدر والفراشة</p></div></div><ul class="chips"><li data-i18n="l5k0">يتعلم ضربة رجل الصدر وتوقيت الإيد</li><li data-i18n="l5k1">يتدرب على تسلسل السحب–التنفس–الضربة–الانزلاق</li><li data-i18n="l5k2">يطور تمرجح الجسم وضربات الدولفين</li><li data-i18n="l5k3">يتعرف على تدريبات الفراشة مع تحسين الزحف والظهر</li></ul><p class="lvr"><b data-i18n="l5l">جاهز للانتقال</b><span data-i18n="l5r">يعمل تنسيق سباحة الصدر وتدريبات دولفين مسيطر عليها.</span></p></article><article class="pnl" data-lv="6" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">6</span><div><h3 data-i18n="l6t">المستوى ٦</h3><p class="lvs" data-i18n="l6s">تطوير السبحات الأربعة</p></div></div><ul class="chips"><li data-i18n="l6k0">يطور سباحة منسقة في السبحات الأربعة</li><li data-i18n="l6k1">يحسن وضع الجسم والتوقيت والتنفس</li><li data-i18n="l6k2">يبني تحمل مع الحفاظ على التكنيك</li><li data-i18n="l6k3">يتدرب على اللفات المناسبة لكل سبحة</li></ul><p class="lvr"><b data-i18n="l6l">جاهز لتقييم الفريق</b><span data-i18n="l6r">يعمل السبحات الأربعة والتحمل المطلوب لتدريب الفريق.</span></p></article><article class="pnl" data-lv="7" role="tabpanel"><div class="pnl-h"><span class="pnl-b" aria-hidden="true">7</span><div><h3 data-i18n="l7t">المستوى ٧</h3><p class="lvs" data-i18n="l7s">فريق النجوم</p></div></div><ul class="chips"><li data-i18n="l7k0">يلتزم بحصص تدريب الفريق المنظمة</li><li data-i18n="l7k1">يطور السرعة والتحمل وتوزيع الجهد</li><li data-i18n="l7k2">يحسن البدايات واللفات والنهايات</li><li data-i18n="l7k3">يتابع تقدمه من خلال أهداف فردية</li></ul><p class="lvr"><b data-i18n="l7l">الانضمام للفريق</b><span data-i18n="l7r">بناءً على تقييم المدرب للتكنيك والتحمل والجاهزية بعد المستوى ٦.</span></p></article></div></div></div></section><script>(function(){var s=document.querySelector("#journey .stepper");if(!s)return;s.classList.add("js");var b=[].slice.call(s.querySelectorAll(".stp")),p=[].slice.call(s.querySelectorAll(".pnl"));function go(n){b.forEach(function(x,j){x.classList.toggle("is-on",j===n);x.setAttribute("aria-selected",j===n?"true":"false")});p.forEach(function(x,j){x.classList.toggle("is-on",j===n)})}b.forEach(function(x,j){x.addEventListener("click",function(){go(j)})})})();</script>
 
 <section id="classes"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="clEy">حصصنا</div><h2 data-i18n="clH">اختر الحصة المناسبة لك</h2><p data-i18n="clP">قل لنا عمر السباح ونرشّح لك المجموعة المناسبة.</p></div>
@@ -381,6 +454,13 @@ a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
 
 <section id="hours" class="alt"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="hrEy">مواعيد العمل</div><h2 data-i18n="hrH">متى تسبح</h2></div>
+<h3 class="hrsg" data-i18n="brHrsH">ساعات الفرع</h3>
+<div class="hrs hb">
+<div class="rv"><b data-i18n="b1b">من الأحد للخميس</b><span data-i18n="b1t">٤ م – ١١ م</span></div>
+<div class="rv"><b data-i18n="b2b">الجمعة</b><span data-i18n="b2t">٧ ص – ٥ م</span></div>
+<div class="rv"><b data-i18n="b3b">السبت</b><span data-i18n="b3t">٧ ص – ١١ م</span></div>
+</div>
+<h3 class="hrsg" data-i18n="clsHrsH">مواعيد الحصص المتاحة للحجز</h3>
 <div class="hrs">
 <div class="rv"><b data-i18n="h1b">من الأحد إلى الخميس</b><span data-i18n="h1t">٤ م – ١١ م</span><small data-i18n="h1s">أطفال، شبه خاص وخاص</small></div>
 <div class="rv"><b data-i18n="h2b">السيدات، الجمعة والسبت</b><span data-i18n="h2t">٧ ص – ١٠ ص</span><small data-i18n="h2s">حصص للسيدات فقط</small></div>
@@ -417,6 +497,7 @@ a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
 <div><div class="eyebrow" data-i18n="iEy">استفسار سريع</div><h2 data-i18n="iH">احكِ لنا عن سباحك</h2><p data-i18n="iP">املأ البيانات ويفتح واتساب برسالتك جاهزة. لا يتم تخزين أي شيء على هذا الموقع.</p><a class="btn btn-ol" href="tel:+201068007852" data-i18n="hCall">اتصل 01068007852</a></div>
 <form id="f" novalidate><div class="r2"><label><span data-i18n="fName">اسمك</span><input id="fn" autocomplete="name"></label><label><span data-i18n="fAge">عمر السباح</span><input id="fa" inputmode="numeric" maxlength="3"></label></div>
 <label><span data-i18n="fCls">الحصة</span><select id="fc"><option value="" data-i18n="fAny">لسه مش متأكد</option><option data-i18n="kH">الأطفال</option><option data-i18n="lH">السيدات</option><option data-i18n="sH">شبه خاص</option><option data-i18n="pH">خاص</option></select></label>
+<div class="r2"><label><span data-i18n="fDay">اليوم المفضل</span><select id="fd"><option value="" data-i18n="fAnyDay">أي يوم</option><option data-i18n="d0">الأحد</option><option data-i18n="d1">الاثنين</option><option data-i18n="d2">الثلاثاء</option><option data-i18n="d3">الأربعاء</option><option data-i18n="d4">الخميس</option><option data-i18n="d5">الجمعة</option><option data-i18n="d6">السبت</option></select></label><label><span data-i18n="fTime">الوقت المفضل</span><select id="ft"><option value="" data-i18n="fAnyTime">أي وقت</option><option data-i18n="tw1">الصبح (٧–١٠ ص)</option><option data-i18n="tw2">بعد الضهر (٤–٦ م)</option><option data-i18n="tw3">بالليل (٦–٩ م)</option><option data-i18n="tw4">متأخر (٩–١١ م)</option></select></label></div>
 <button class="btn btn-wa" type="submit"><span data-i18n="fSend">أرسل على واتساب</span></button><p class="fn" data-i18n="fNote">نرد عليك على واتساب.</p></form>
 </div></div></section>
 </main>
