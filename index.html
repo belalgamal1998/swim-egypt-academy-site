@@ -146,6 +146,31 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .gal figcaption{font-size:13px;color:var(--mut);padding:10px 12px;background:#fff}
 @media(max-width:980px){.gal{grid-template-columns:repeat(2,1fr)}.steps{gap:var(--s2)}}
 @media(max-width:640px){.gal{grid-template-columns:repeat(2,1fr);gap:var(--s1)}.gal figcaption{display:none}.steps{grid-template-columns:1fr}.steps li{padding:var(--s3)}}
+/* hero video */
+.hero-vid{opacity:0;transition:opacity .9s ease}.hero-vid.on{opacity:1}
+/* from the pool */
+.vids{display:grid;grid-template-columns:1fr 260px 1fr;gap:var(--s3);align-items:center}
+.vc{margin:0}
+.vplay{display:block;width:100%;padding:0;border:0;background:#041d38;border-radius:var(--r2);overflow:hidden;position:relative;cursor:pointer;box-shadow:var(--sh1)}
+.vplay img{display:block;width:100%;height:auto;object-fit:cover}
+.vc:not(.vv) .vplay img{aspect-ratio:16/9}
+.vv .vplay img{aspect-ratio:9/16}
+.pbtn{position:absolute;inset:0;display:grid;place-items:center}
+.pbtn:before{content:"";width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.94);box-shadow:0 10px 30px rgba(4,29,56,.35);transition:transform .25s ease}
+.pbtn:after{content:"";position:absolute;width:0;height:0;border-left:20px solid var(--navy);border-top:12px solid transparent;border-bottom:12px solid transparent;margin-inline-start:6px}
+.vplay:hover .pbtn:before{transform:scale(1.08)}
+.vc figcaption{font-size:14px;color:var(--mut);padding:10px 2px 0;text-align:center}
+.vplayer{width:100%;display:block;border-radius:var(--r2);background:#041d38;box-shadow:var(--sh2)}
+/* prices + notes */
+.cls .pr{margin:2px 0 10px;font-weight:800;font-size:22px;letter-spacing:-.02em;color:var(--ink)}
+.cls .pr span{font-size:13px;font-weight:600;color:var(--mut);letter-spacing:0}
+.notes{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:var(--s4)}
+.notes span{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:11px 18px;font-size:14px;font-weight:700;color:var(--ink);box-shadow:var(--sh1)}
+.notes span:before{content:"\2713";color:var(--teal);font-weight:800}
+.soc{display:flex;gap:10px;margin-top:var(--s2)}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);color:#fff;transition:background .2s ease}
+.soc a:hover{background:rgba(255,255,255,.24)}
+@media(max-width:980px){.vids{grid-template-columns:1fr;gap:var(--s3)}.vv .vplay{max-width:320px;margin:0 auto}.vc figcaption{text-align:start}}
 @media(max-width:980px){.grid4,.why .g{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}.inq,.branch{grid-template-columns:1fr}.pic{max-width:520px;transform:none}[dir=rtl] .pic{transform:none}.nav{display:none}.nav.open{display:flex;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);gap:4px;box-shadow:var(--sh2)}.nav.open a{padding:14px 4px}.burger{display:flex}.open{margin-inline-start:auto}.hd .book{display:none}}
 @media(max-width:640px){section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.open2{display:inline-flex}.hd .open{display:none}.top .wrap{justify-content:center}.top .tel,.top .wa{display:none}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
 .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.sticky .btn{min-height:50px;padding:0 10px}}
@@ -170,14 +195,15 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><i></i></button>
 </div></header>
 <main id="main">
-<section class="hero" id="top" data-video="">
+<section class="hero" id="top" data-video="hero.mp4">
 <picture><source media="(max-width:640px)" srcset="pool-m.webp"><img class="bg" src="pool-d.webp" width="1600" height="640" alt="" fetchpriority="high"></picture>
 <div class="wrap">
 <div>
 <div class="eyebrow" data-i18n="hEy">Swim Egypt Academy &middot; Rehab, New Cairo</div>
 <h1 data-i18n="hH1">Learn to swim with confidence</h1>
 <p class="lead" data-i18n="hP">Small groups of 4 to 5 swimmers in a heated pool, with a clear level program and a monthly evaluation for every swimmer.</p>
-<div class="cta"><a class="btn btn-wa" data-wa="trial" href="https://wa.me/201068007852"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="hTrial">Book a trial session</span></a><a class="btn btn-ol" href="tel:+201068007852" data-i18n="hCall">Call 01068007852</a></div>
+<div class="cta"><a class="btn btn-wa" data-wa="trial" href="https://wa.me/201068007852"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="hTrial">Book a trial session</span></a><a class="btn btn-ol" href="tel:+201068007852" data-i18n="hCall">Call 01068007852</a>
+<div class="soc"><a href="https://www.instagram.com/swimegyptacademy" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1DQQ3EbwLy/" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.5v3h2.8v8z"/></svg></a></div></div>
 <div class="chips"><b data-i18n="c1">Heated pool</b><b data-i18n="c2">Groups of 4 to 5</b><b data-i18n="c3">Level program</b><b data-i18n="c4">Monthly evaluation</b></div>
 </div>
 <figure class="pic" style="margin:0"><img src="hero-group.webp" width="960" height="720" alt="A coach in the pool with four smiling young swimmers sitting on the pool edge">
@@ -205,11 +231,13 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div class="age rv"><div><h3 data-i18n="ageH">How old is your swimmer?</h3><p id="ageNote" aria-live="polite"></p></div>
 <div class="pills" role="group" aria-label="Age"><button type="button" data-age="3-5" aria-pressed="false" data-i18n="ag1">3-5</button><button type="button" data-age="6-9" aria-pressed="false" data-i18n="ag2">6-9</button><button type="button" data-age="10-14" aria-pressed="false" data-i18n="ag3">10-14</button><button type="button" data-age="adult" aria-pressed="false" data-i18n="adult">Adult</button></div></div>
 <div class="grid4">
-<article class="cls rv" id="c-kids" data-kind="kids"><div class="ph"><img src="card-kids.webp" width="720" height="480" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><span class="tag" data-i18n="tKids">Group of 4 to 5</span></div><div class="bd"><h3 data-i18n="kH">Kids</h3><p data-i18n="kP">Group lessons that build water confidence, then technique.</p><ul><li data-i18n="k1">4 to 5 swimmers per group</li><li data-i18n="k2">Level program</li></ul><a class="lnk" data-wa="Kids" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
+<article class="cls rv" id="c-kids" data-kind="kids"><div class="ph"><img src="card-kids.webp" width="720" height="480" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><span class="tag" data-i18n="tKids">Group of 4 to 5</span></div><div class="bd"><h3 data-i18n="kH">Kids</h3><div class="pr"><span data-i18n="prK">1,400</span> <span data-i18n="permo">EGP / month</span></div><p data-i18n="kP">Group lessons that build water confidence, then technique.</p><ul><li data-i18n="k1">4 to 5 swimmers per group</li><li data-i18n="k2">Level program</li></ul><a class="lnk" data-wa="Kids" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
 <article class="cls rv" id="c-ladies" data-kind="adult"><div class="ph"><span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.6"/><path d="M12 13c-3 0-5 2-5.5 5L5 21h14l-1.5-3c-.5-3-2.5-5-5.5-5z"/></svg></span><span class="tag" data-i18n="tLad">Fri &amp; Sat, 7-10 AM</span></div><div class="bd"><h3 data-i18n="lH">Ladies</h3><p data-i18n="lP">Women-only sessions in the morning, in the same heated pool.</p><ul><li data-i18n="l1">Friday and Saturday, 7 to 10 AM</li><li data-i18n="l2">Level program</li></ul><a class="lnk" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
-<article class="cls rv" id="c-semi" data-kind="kids"><div class="ph"><img src="card-semi.webp" width="720" height="480" loading="lazy" alt="A young swimmer in goggles smiling in the pool at sunset"><span class="tag" data-i18n="tSemi">2 swimmers</span></div><div class="bd"><h3 data-i18n="sH">Semi-private</h3><p data-i18n="sP">A class of two, so the coach can focus on each swimmer.</p><ul><li data-i18n="s1">Only 2 swimmers</li><li data-i18n="s2">Faster progress</li></ul><a class="lnk" data-wa="Semi-private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
-<article class="cls rv" id="c-private" data-kind="adult"><div class="ph"><img src="card-private.webp" width="720" height="480" loading="lazy" alt="The academy pool with lane ropes under a sunny sky"><span class="tag" data-i18n="tPriv">1 swimmer</span></div><div class="bd"><h3 data-i18n="pH">Private</h3><p data-i18n="pP">One swimmer, one coach, at a time that suits you.</p><ul><li data-i18n="p1">Fully focused sessions</li><li data-i18n="p2">Kids and adults</li></ul><a class="lnk" data-wa="Private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
-</div></div></section>
+<article class="cls rv" id="c-semi" data-kind="kids"><div class="ph"><img src="card-semi.webp" width="720" height="480" loading="lazy" alt="A young swimmer in goggles smiling in the pool at sunset"><span class="tag" data-i18n="tSemi">2 swimmers</span></div><div class="bd"><h3 data-i18n="sH">Semi-private</h3><div class="pr"><span data-i18n="prS">2,200</span> <span data-i18n="permo">EGP / month</span></div><p data-i18n="sP">A class of two, so the coach can focus on each swimmer.</p><ul><li data-i18n="s1">Only 2 swimmers</li><li data-i18n="s2">Faster progress</li></ul><a class="lnk" data-wa="Semi-private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
+<article class="cls rv" id="c-private" data-kind="adult"><div class="ph"><img src="card-private.webp" width="720" height="480" loading="lazy" alt="The academy pool with lane ropes under a sunny sky"><span class="tag" data-i18n="tPriv">1 swimmer</span></div><div class="bd"><h3 data-i18n="pH">Private</h3><div class="pr"><span data-i18n="prP">3,500</span> <span data-i18n="permo">EGP / month</span></div><p data-i18n="pP">One swimmer, one coach, at a time that suits you.</p><ul><li data-i18n="p1">Fully focused sessions</li><li data-i18n="p2">Kids and adults</li></ul><a class="lnk" data-wa="Private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">Ask about this class</span></a></div></article>
+</div>
+<div class="notes rv"><span data-i18n="ntFlex">Flexible scheduling: we'll find a slot that fits you</span><span data-i18n="ntSib">Sibling discount available</span></div>
+</div></section>
 
 <!-- LADIES BLOCK: self-contained. Delete this whole section, the nav link, the footer link and the Ladies card to remove it. -->
 <section id="ladies" style="padding-top:0"><div class="wrap"><div class="banner rv"><div><div class="eyebrow" data-i18n="bEy">Ladies</div><h2 data-i18n="bH">Swimming lessons for women</h2><p data-i18n="bP">Ladies sessions run on Friday and Saturday, 7:00 to 10:00 AM, in a heated pool with clear levels and a monthly evaluation.</p></div><a class="btn btn-wh" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="bBtn">Book a ladies session</span></a></div></div></section>
@@ -221,6 +249,15 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <figure><img src="coach-child.webp" width="800" height="600" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><figcaption data-i18n="g2">One to one in the water</figcaption></figure>
 <figure><img src="card-private.webp" width="720" height="480" loading="lazy" alt="The academy pool with lane ropes under a clear sky"><figcaption data-i18n="g3">Our heated pool</figcaption></figure>
 <figure><img src="sunset4.webp" width="800" height="600" loading="lazy" alt="A young swimmer in a cap and goggles at sunset"><figcaption data-i18n="g4">Evening sessions</figcaption></figure>
+</div>
+</div></section>
+
+<section id="pool"><div class="wrap">
+<div class="sh rv"><div class="eyebrow" data-i18n="vpEy">From the pool</div><h2 data-i18n="vpH">Inside our sessions</h2><p data-i18n="vpP">Short clips from the academy pool. Tap to play with sound.</p></div>
+<div class="vids">
+<figure class="vc rv"><button type="button" class="vplay" data-src="clip1.mp4" aria-label="Play clip: children jumping into the pool"><img src="poster1.webp" width="848" height="478" loading="lazy" alt="Children jumping into the pool"><span class="pbtn" aria-hidden="true"></span></button><figcaption data-i18n="v1c">Jumping in</figcaption></figure>
+<figure class="vc vv rv"><button type="button" class="vplay" data-src="clip2.mp4" aria-label="Play clip: a young swimmer in the pool"><img src="poster2.webp" width="478" height="850" loading="lazy" alt="A young swimmer in goggles in the pool"><span class="pbtn" aria-hidden="true"></span></button><figcaption data-i18n="v2c">Underwater and back</figcaption></figure>
+<figure class="vc rv"><button type="button" class="vplay" data-src="clip3.mp4" aria-label="Play clip: a swimmer crossing the pool"><img src="poster3.webp" width="848" height="478" loading="lazy" alt="A swimmer in a red swimsuit crossing the pool"><span class="pbtn" aria-hidden="true"></span></button><figcaption data-i18n="v3c">Full length</figcaption></figure>
 </div>
 </div></section>
 
