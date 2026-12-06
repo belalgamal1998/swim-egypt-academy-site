@@ -1,4 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://belalgamal1998.github.io/swim-egypt-academy-site/</loc><lastmod>2026-12-06</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://belalgamal1998.github.io/swim-egypt-academy-site/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://belalgamal1998.github.io/swim-egypt-academy-site/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://belalgamal1998.github.io/swim-egypt-academy-site/ar/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://belalgamal1998.github.io/swim-egypt-academy-site/"/>
+<lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+</url>
+<url>
+<loc>https://belalgamal1998.github.io/swim-egypt-academy-site/ar/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://belalgamal1998.github.io/swim-egypt-academy-site/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://belalgamal1998.github.io/swim-egypt-academy-site/ar/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://belalgamal1998.github.io/swim-egypt-academy-site/"/>
+<lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+</url>
 </urlset>
