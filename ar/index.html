@@ -166,6 +166,21 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .tst blockquote span{color:var(--mut)}
 @media(max-width:980px){.tst{grid-template-columns:1fr}}
 [hidden]{display:none!important}
+.incl{max-width:860px;margin:var(--s4) auto 0}
+.acc{border:1px solid var(--line);border-radius:var(--r2);background:#fff;box-shadow:var(--sh1);padding:6px 18px}
+.acc summary{cursor:pointer;font-weight:800;font-size:18px;color:var(--navy);padding:12px 0;list-style:none}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary:after{content:"+";float:inline-end;font-size:22px;line-height:1;color:var(--teal)}
+.acc[open] summary:after{content:"\2013"}
+.inclist{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:12px}
+.inclist li{display:grid;gap:4px;padding-top:12px;border-top:1px solid var(--line)}
+.inclist b{font-size:15px;color:var(--ink)}
+.inclist span{font-size:15px;color:var(--mut);line-height:1.55}
+.lprice{margin:10px 0 0;font-size:13px;font-weight:700;color:var(--teal)}
+.hrsnote{margin:var(--s4) auto 0;max-width:640px;text-align:center;font-size:16px;font-weight:700;color:var(--navy)}
+.upd{margin:8px auto 0;text-align:center;font-size:13px;color:var(--mut)}
+a.badge{text-decoration:none;color:var(--ink)}
+a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
 /* hero video */
 .hero-vid{opacity:0;transition:opacity .9s ease}.hero-vid.on{opacity:1}
 /* from the pool */
@@ -250,7 +265,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div class="chips"><b data-i18n="c1">مسبح مُدفأ</b><b data-i18n="c2">مجموعات من ٤ إلى ٥</b><b data-i18n="c3">برنامج مستويات</b><b data-i18n="c4">تقييم شهري</b></div>
 </div>
 <figure class="pic" style="margin:0"><img src="../hero-pair.webp" width="960" height="720" alt="A coach and a young swimmer smiling together in the pool">
-<div class="badge"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><span data-i18n="rate">٥٫٠ على جوجل</span><small data-i18n="rate2">١٣ تقييمًا · صفحة موثّقة</small></span></div></figure>
+<a class="badge" href="https://maps.app.goo.gl/w6vbU1pmBkUf3qi3A" target="_blank" rel="noopener"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><span data-i18n="rate">٥٫٠ على جوجل</span><small data-i18n="rate2">١٣ تقييمًا · صفحة موثّقة</small></span></a></figure>
 </div></section>
 
 <section class="why" aria-label="ليه سويم إيجيبت"><div class="wrap"><div class="g">
@@ -275,16 +290,26 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <div class="pills" role="group" aria-label="السن"><button type="button" data-age="3-5" aria-pressed="false" data-i18n="ag1">٣–٥</button><button type="button" data-age="6-9" aria-pressed="false" data-i18n="ag2">٦–٩</button><button type="button" data-age="10-14" aria-pressed="false" data-i18n="ag3">١٠–١٤</button><button type="button" data-age="adult" aria-pressed="false" data-i18n="adult">بالغ</button></div></div>
 <div class="grid4">
 <article class="cls rv" id="c-kids" data-kind="kids"><div class="ph"><img src="../card-kids.webp" width="720" height="480" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><span class="tag" data-i18n="tKids">مجموعة من ٤ إلى ٥</span></div><div class="bd"><h3 data-i18n="kH">الأطفال</h3><div class="pr"><span data-i18n="prK">١٬٤٠٠</span> <span data-i18n="permo">جنيه / شهر</span></div><p data-i18n="kP">حصص جماعية تبني الثقة في الماء ثم التكنيك.</p><ul><li data-i18n="k1">٤ إلى ٥ سباحين في المجموعة</li><li data-i18n="k2">برنامج مستويات</li></ul><a class="lnk" data-wa="Kids" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">اسأل عن هذه الحصة</span></a></div></article>
-<article class="cls rv" id="c-ladies" data-kind="adult"><div class="ph"><img src="../ladies-card.webp" width="720" height="480" loading="lazy" alt="Two women in the academy pool"><span class="tag" data-i18n="tLad">الجمعة والسبت ٧–١٠ ص</span></div><div class="bd"><h3 data-i18n="lH">السيدات</h3><p data-i18n="lP">حصص للسيدات فقط في الصباح، في نفس المسبح المُدفأ.</p><ul><li data-i18n="l1">الجمعة والسبت، من ٧ إلى ١٠ ص</li><li data-i18n="l2">برنامج مستويات</li></ul><a class="lnk" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">اسأل عن هذه الحصة</span></a></div></article>
+<article class="cls rv" id="c-ladies" data-kind="adult"><div class="ph"><img src="../ladies-card.webp" width="720" height="480" loading="lazy" alt="Two women in the academy pool"><span class="tag" data-i18n="tLad">الجمعة والسبت ٧–١٠ ص</span></div><div class="bd"><h3 data-i18n="lH">السيدات</h3><div class="pr"><span data-i18n="prLad">من ١٬٤٠٠</span> <span data-i18n="permo">جنيه / شهر</span></div><p data-i18n="lP">حصص للسيدات فقط في الصباح، في نفس المسبح المُدفأ.</p><ul><li data-i18n="l1">الجمعة والسبت · ٧–١٠ ص</li><li data-i18n="l2">برنامج مستويات</li></ul><a class="lnk" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">اسأل عن هذه الحصة</span></a></div></article>
 <article class="cls rv" id="c-semi" data-kind="kids"><div class="ph"><img src="../card-semi.webp" width="720" height="480" loading="lazy" alt="A young swimmer in goggles smiling in the pool at sunset"><span class="tag" data-i18n="tSemi">سباحان</span></div><div class="bd"><h3 data-i18n="sH">شبه خاص</h3><div class="pr"><span data-i18n="prS">٢٬٢٠٠</span> <span data-i18n="permo">جنيه / شهر</span></div><p data-i18n="sP">حصة لاثنين فقط، فيركّز المدرب على كل سباح.</p><ul><li data-i18n="s1">سباحان فقط</li><li data-i18n="s2">تقدّم أسرع</li></ul><a class="lnk" data-wa="Semi-private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">اسأل عن هذه الحصة</span></a></div></article>
 <article class="cls rv" id="c-private" data-kind="adult"><div class="ph"><img src="../card-coach.webp" width="720" height="480" loading="lazy" alt="A Swim Egypt Academy coach at the pool"><span class="tag" data-i18n="tPriv">سباح واحد</span></div><div class="bd"><h3 data-i18n="pH">خاص</h3><div class="pr"><span data-i18n="prP">٣٬٥٠٠</span> <span data-i18n="permo">جنيه / شهر</span></div><p data-i18n="pP">سباح واحد ومدرب واحد، في الوقت المناسب لك.</p><ul><li data-i18n="p1">حصص مركّزة بالكامل</li><li data-i18n="p2">للأطفال والكبار</li></ul><a class="lnk" data-wa="Private" href="https://wa.me/201068007852"><span class="arr" data-i18n="ask">اسأل عن هذه الحصة</span></a></div></article>
+</div>
+<div class="incl rv">
+<details class="acc" open><summary data-i18n="incH">إيه اللي داخل في الاشتراك</summary>
+<ul class="inclist">
+<li><b data-i18n="inc1t">٨ حصص في الشهر الميلادي</b><span data-i18n="inc1p">الباقة بتشمل ٨ حصص في الشهر الميلادي، مش ٤ أسابيع.</span></li>
+<li><b data-i18n="inc2t">مدة الحصة</b><span data-i18n="inc2p">مدة الحصة ٦٠ دقيقة من سن ٣ سنين. الأصغر من كده بتكون الحصة أقصر.</span></li>
+<li><b data-i18n="inc3t">الغياب</b><span data-i18n="inc3p">إذن أو مرض مرة واحدة في الشهر مجانًا (الحصة متتحسبش)، وبعد كده أي غياب بيتحسب من الـ٨. الغياب من غير إذن مبيتعوضش. الحصة المتعوضة بتتحسب من الـ٨.</span></li>
+<li><b data-i18n="inc4t">البداية والنهاية</b><span data-i18n="inc4p">الاشتراك بيبدأ وينتهي مع الشهر الميلادي. اللي يبدأ في نص الشهر بياخد الحصص الباقية بسعر متناسب.</span></li>
+</ul>
+</details>
 </div>
 <div class="notes rv"><span data-i18n="ntFlex">مواعيد مرنة: بنلاقي الوقت اللي يناسبك</span><span data-i18n="ntSib">خصم للأخوات متاح</span></div>
 </div></section>
 
 <!-- LADIES BLOCK: self-contained. Delete this whole section, the nav link, the footer link and the Ladies card to remove it. -->
 <section id="ladies" class="ladies"><div class="wrap"><div class="lad rv">
-<div class="lad-tx"><div class="eyebrow" data-i18n="bEy">السيدات</div><h2 data-i18n="bH">حصص السيدات</h2><p data-i18n="bP">مواعيد مسبح مخصصة للسيدات، مع مدربات على الحوض.</p><p class="lad-hrs"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="bHrs">الجمعة والسبت، من ٧ لـ١٠ الصبح</span></p><a class="btn btn-nv" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="bBtn">اسأل عن حصص السيدات</span></a></div>
+<div class="lad-tx"><div class="eyebrow" data-i18n="bEy">السيدات</div><h2 data-i18n="bH">حصص السيدات</h2><p data-i18n="bP">مواعيد مسبح مخصصة للسيدات، مع مدربات على الحوض.</p><p class="lad-hrs"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="bHrs">الجمعة والسبت · ٧–١٠ الصبح</span></p><a class="btn btn-nv" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="bBtn">اسأل عن حصص السيدات</span></a></div>
 <figure class="lad-img"><img src="../ladies.webp" width="800" height="600" loading="lazy" alt="Two women smiling in the pool during a ladies session"></figure>
 </div></div></section>
 
@@ -333,10 +358,13 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <section id="hours" class="alt"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="hrEy">مواعيد العمل</div><h2 data-i18n="hrH">متى تسبح</h2></div>
 <div class="hrs">
-<div class="rv"><b data-i18n="h1b">من الأحد إلى الخميس</b><span data-i18n="h1t">٤ م – ١١ م</span><small data-i18n="h1s">أطفال، شبه خاص وخاص</small></div>
-<div class="rv"><b data-i18n="h2b">السيدات، الجمعة والسبت</b><span data-i18n="h2t">٧ ص – ١٠ ص</span><small data-i18n="h2s">حصص للسيدات فقط</small></div>
+<div class="rv"><b data-i18n="h1b">من الأحد إلى الخميس</b><span data-i18n="h1t">٤ م – ١١ م</span><small data-i18n="h1s">أطفال، شبه خاص وخاص</small></div>
+<div class="rv"><b data-i18n="h2b">السيدات، الجمعة والسبت</b><span data-i18n="h2t">٧ ص – ١٠ ص</span><small data-i18n="h2s">حصص للسيدات فقط</small></div>
 <div class="rv"><b data-i18n="h3b">الجمعة والسبت</b><span data-i18n="h3t">حصص مختلطة</span><small data-i18n="h3s">الجمعة حتى ٥ م<br>السبت ١٠ ص - ١١ م</small></div>
-</div></div></section>
+</div>
+<p class="hrsnote rv" data-i18n="hrsNote">المواعيد بتتأكد على واتساب — كلمنا نحجز مكانك</p>
+<p class="upd" data-i18n="updNote">آخر تحديث للمحتوى: ٦ ديسمبر ٢٠٢٦</p>
+</div></section>
 
 <section id="branch"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="brEy">فرعنا</div><h2 data-i18n="brH">تجدنا في الرحاب</h2><p data-i18n="brP">تعال شوف المسبح قبل ما تحجز.</p></div>
@@ -355,6 +383,9 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <details class="rv"><summary data-i18n="q3">ماذا نُحضر معنا؟</summary><p data-i18n="a3">ملابس سباحة، وغطاء رأس، ونظارة سباحة، ومنشفة.</p></details>
 <details class="rv"><summary data-i18n="q4">كيف تعمل المستويات والتقييم؟</summary><p data-i18n="a4">كل سباح يتبع برنامج المستويات. كل شهر يوجد تقييم، وهو الذي يحدد متى ينتقل السباح للمستوى التالي.</p></details>
 <details class="rv"><summary data-i18n="q5">كيف أحجز؟</summary><p data-i18n="a5">اضغط أي زر واتساب. رسالتك جاهزة، وعليك فقط الإرسال.</p></details>
+<details class="rv"><summary data-i18n="q6">مدة الحصة قد إيه؟</summary><p data-i18n="a6">مدة الحصة ٦٠ دقيقة من سن ٣ سنين. الأصغر من كده بتكون الحصة أقصر.</p></details>
+<details class="rv"><summary data-i18n="q7">الاشتراك بيمشي إزاي؟</summary><p data-i18n="a7">الباقة بتشمل ٨ حصص في الشهر الميلادي، والاشتراك بيبدأ وينتهي مع الشهر. اللي يبدأ في نص الشهر بياخد الحصص الباقية بسعر متناسب. لتفاصيل الدفع كلمنا على واتساب.</p></details>
+<details class="rv"><summary data-i18n="q8">لو غبنا حصة؟</summary><p data-i18n="a8">إذن أو مرض مرة واحدة في الشهر مجانًا (الحصة متتحسبش)، وبعد كده أي غياب بيتحسب من الـ٨. الغياب من غير إذن مبيتعوضش. الحصة المتعوضة بتتحسب من الـ٨.</p></details>
 </div></div></section>
 
 <section id="contact"><div class="wrap"><div class="inq rv">
