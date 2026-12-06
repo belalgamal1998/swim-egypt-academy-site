@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://belalgamal1998.github.io/swimegypt/sitemap.xml
+Sitemap: https://swimegypt.github.io/sitemap.xml
