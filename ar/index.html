@@ -62,7 +62,7 @@ section{padding:var(--s6) 0}
 .burger i{display:block;width:20px;height:2px;background:var(--navy);box-shadow:0 6px 0 var(--navy),0 -6px 0 var(--navy)}
 /* hero */
 .hero{position:relative;color:#fff;background:var(--navy);padding:0;overflow:hidden;isolation:isolate}
-.hero .bg,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;z-index:-2}
+.hero .bg,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2}
 .hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(4,29,56,.94) 0%,rgba(6,41,79,.80) 38%,rgba(6,41,79,.42) 68%,rgba(6,41,79,.16) 100%)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s5);align-items:center;padding-top:var(--s6);padding-bottom:calc(var(--s6) + 24px)}
 .hero h1{font-size:clamp(36px,5.6vw,60px);margin:14px 0 var(--s2)}
@@ -156,8 +156,9 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .how2 .steps{grid-template-columns:1fr}
 .how2 .lad-img img{aspect-ratio:4/3}
 @media(max-width:980px){.how2{grid-template-columns:1fr}.how2 .lad-img{order:-1}}
-.tst{display:grid;grid-template-columns:.85fr 1.15fr;gap:var(--s5);align-items:center}
-.tstc{display:grid;gap:var(--s2)}
+.tst{display:grid;grid-template-columns:1fr;gap:var(--s2)}
+.tstc{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2)}
+@media(max-width:980px){.tstc{grid-template-columns:1fr}}
 .tst blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:18px 20px;box-shadow:var(--sh1)}
 .tst blockquote p{margin:0 0 10px;color:var(--ink);font-size:16px}
 .tst blockquote footer{display:flex;gap:8px;align-items:baseline;font-size:13px}
@@ -197,7 +198,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .co figcaption b{display:block;font-size:15px;font-weight:800;line-height:1.25}
 .co figcaption span{font-size:12px;opacity:.88}
 .fndg{position:absolute;top:10px;inset-inline-start:10px;background:var(--cyan);color:var(--navy);font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.04em}
-.co img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;transition:transform .6s ease}
+.co img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 18%;transition:transform .6s ease}
 @media(min-width:641px){.co figcaption b{font-size:clamp(13px,1.05vw,15px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .co:hover img{transform:scale(1.04)}
 .coachline{text-align:center;margin:var(--s4) auto 0;font-size:17px;color:var(--mut);max-width:620px}
@@ -248,7 +249,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <p class="frompr" data-i18n="fromPr">من ١٬٤٠٠ ج.م / شهر</p><div class="soc"><a href="https://www.instagram.com/swimegyptacademy" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1DQQ3EbwLy/" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.5v3h2.8v8z"/></svg></a></div></div>
 <div class="chips"><b data-i18n="c1">مسبح مُدفأ</b><b data-i18n="c2">مجموعات من ٤ إلى ٥</b><b data-i18n="c3">برنامج مستويات</b><b data-i18n="c4">تقييم شهري</b></div>
 </div>
-<figure class="pic" style="margin:0"><img src="../hero-group.webp" width="960" height="720" alt="A coach in the pool with four smiling young swimmers sitting on the pool edge">
+<figure class="pic" style="margin:0"><img src="../hero-pair.webp" width="960" height="720" alt="A coach and a young swimmer smiling together in the pool">
 <div class="badge"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><span data-i18n="rate">٥٫٠ على جوجل</span><small data-i18n="rate2">١٣ تقييمًا · صفحة موثّقة</small></span></div></figure>
 </div></section>
 
@@ -322,7 +323,6 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <section id="reviews" class="alt" hidden><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="tstEy">أولياء الأمور</div><h2 data-i18n="tstH">بيقولوا إيه</h2><p data-i18n="tstP">كلمات قصيرة من أسر في المسبح.</p></div>
 <div class="tst">
-<figure class="lad-img rv"><img src="../testi-pair.webp" width="800" height="600" loading="lazy" alt="A coach and a young swimmer smiling in the pool"></figure>
 <div class="tstc">
 <blockquote class="rv"><p data-i18n="t1p">[نص مؤقت] شهادة قصيرة من أحد أولياء الأمور.</p><footer><b data-i18n="t1n">[اسم ولي الأمر]</b><span data-i18n="t1m">مجموعة الأطفال</span></footer></blockquote>
 <blockquote class="rv"><p data-i18n="t2p">[نص مؤقت] شهادة قصيرة من أحد أولياء الأمور.</p><footer><b data-i18n="t2n">[اسم ولي الأمر]</b><span data-i18n="t2m">حصص السيدات</span></footer></blockquote>
