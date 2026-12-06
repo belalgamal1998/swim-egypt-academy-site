@@ -54,9 +54,9 @@ section{padding:var(--s6) 0}
 .nav{display:flex;gap:var(--s3);margin-inline-start:auto}
 .nav a{text-decoration:none;font-weight:700;font-size:15px;padding:8px 2px;border-bottom:3px solid transparent;transition:border-color .2s}
 .nav a:hover{border-color:var(--cyan)}
-
-
-
+.open{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;background:#eef3f8;white-space:nowrap}
+.open i{width:9px;height:9px;border-radius:50%;background:#9aa9b9}.open.on{background:#e4f8ec;color:#0b5b2e}.open.on i{background:#17b35a;box-shadow:0 0 0 4px rgba(23,179,90,.2)}.open.off{background:#fdecee;color:#8d1220}.open.off i{background:var(--red)}
+.open2{display:none;align-items:center;gap:7px;font-weight:700}.open2 i{width:8px;height:8px;border-radius:50%;background:#9aa9b9}.open2.on i{background:#4be08a}.open2.off i{background:#ffb347}
 .lang{min-width:48px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;font:700 14px var(--f);cursor:pointer;color:var(--navy)}
 .burger{display:none;width:48px;height:48px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;align-items:center;justify-content:center}
 .burger i{display:block;width:20px;height:2px;background:var(--navy);box-shadow:0 6px 0 var(--navy),0 -6px 0 var(--navy)}
@@ -247,12 +247,12 @@ a.badge:hover{box-shadow:0 0 0 3px rgba(34,195,214,.45)}
 .lad-img{margin:0;border-radius:var(--r3);overflow:hidden;box-shadow:var(--sh2)}
 .lad-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 @media(max-width:980px){.lad{grid-template-columns:1fr;gap:var(--s3)}.lad-img{order:-1}}
-@media(max-width:980px){.grid4,.why .g{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}.inq,.branch{grid-template-columns:1fr}.pic{max-width:520px;transform:none}[dir=rtl] .pic{transform:none}.nav{display:none}.nav.is-open{display:flex;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);gap:4px;box-shadow:var(--sh2);z-index:5}.nav.is-open a{padding:14px 4px}.burger{display:flex}.hd .book{display:none}}
+@media(max-width:980px){.grid4,.why .g{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}.inq,.branch{grid-template-columns:1fr}.pic{max-width:520px;transform:none}[dir=rtl] .pic{transform:none}.nav{display:none}.nav.is-open{display:flex;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);gap:4px;box-shadow:var(--sh2);z-index:5}.nav.is-open a{padding:14px 4px}.burger{display:flex}.open{margin-inline-start:auto}.hd .book{display:none}}
 @media(max-width:980px){[dir=rtl] .hd .wrap{flex-direction:row-reverse}}
 @media(max-width:640px){[dir=rtl] p,[dir=rtl] li,[dir=rtl] small,[dir=rtl] .c p,[dir=rtl] .inclist span{line-height:1.85}[dir=rtl] .btn,[dir=rtl] .lnk,[dir=rtl] summary{min-height:44px}}
 @media(max-width:640px){main{display:flex;flex-direction:column}
 #top{order:1}.why{order:2}#why{order:2}#how{order:3}#journey{order:4}#classes{order:5}#ladies{order:6}#hours{order:7}#safety{order:8}#coaches{order:9}#gallery{order:10}#pool{order:11}#reviews{order:12}#branch{order:13}#faq{order:14}#contact{order:15}}
-@media(max-width:640px){.hero .wrap{padding-top:22px;gap:var(--s3)}.hero .chips{display:none}.hero .lead{font-size:16px;margin-bottom:14px}.hero h1{margin:10px 0 12px}.hero .pic{max-width:340px}section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.top{display:none}.top .tel,.top .wa{display:none}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
+@media(max-width:640px){.hero .wrap{padding-top:22px;gap:var(--s3)}.hero .chips{display:none}.hero .lead{font-size:16px;margin-bottom:14px}.hero h1{margin:10px 0 12px}.hero .pic{max-width:340px}section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.open2{display:inline-flex}.hd .open{display:none}.top .wrap{justify-content:center}.top .tel,.top .wa{display:none}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
 .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.sticky .btn{min-height:50px;padding:0 10px}}
 section.jrA{position:relative;overflow:hidden;color:#E8F2F8;background:radial-gradient(900px 420px at 12% -8%,rgba(34,195,214,.26),transparent 62%),radial-gradient(760px 380px at 88% 108%,rgba(11,114,133,.30),transparent 60%),linear-gradient(180deg,#062539 0%,#04182A 100%)}
 .jrA:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='70' viewBox='0 0 140 70'%3E%3Cpath d='M0 35c23-16 47 16 70 0s47-16 70 0' fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.2'/%3E%3C/svg%3E");background-size:140px 70px}
@@ -357,14 +357,14 @@ section{padding:clamp(60px,7.5vw,100px) 0}
 <a class="sr skip" href="#main" data-i18n="skip">تجاوز إلى المحتوى</a>
 <div class="top"><div class="wrap">
 <a class="tel" href="tel:+201068007852">01068007852</a>
-<span class="tx" data-i18n="topTx">مسبح مُدفأ · الرحاب، القاهرة الجديدة</span>
+<span class="tx" data-i18n="topTx">مسبح مُدفأ · الرحاب، القاهرة الجديدة</span><span class="open2" id="open2" role="status"><i></i><span class="tt">&nbsp;</span></span>
 <a class="wa" href="https://wa.me/201068007852" rel="noopener">WhatsApp</a>
 </div></div>
 <header class="hd"><div class="wrap">
 <a class="logo" href="#top" aria-label="Swim Egypt Academy"><img src="../logo.webp" width="147" height="60" alt="Swim Egypt Academy logo"></a>
 <nav class="nav" id="nav" aria-label="Main">
 <a href="#classes" data-i18n="nClasses">الحصص</a><a href="#ladies" data-i18n="nLadies">السيدات</a><a href="#hours" data-i18n="nHours">المواعيد</a><a href="#gallery" data-i18n="nGal">الصور</a><a href="#faq" data-i18n="nFaq">أسئلة</a><a href="#contact" data-i18n="nContact">تواصل</a></nav>
-
+<span class="open" id="open"><i></i><span class="tt">&nbsp;</span></span>
 <button class="lang" id="lang" type="button" aria-label="AR, switch language to Arabic">AR</button>
 <a class="btn btn-nv book" href="#contact" data-wa="book" data-i18n="book">احجز الآن</a>
 <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false"><i></i></button>
