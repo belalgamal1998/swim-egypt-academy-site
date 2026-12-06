@@ -185,6 +185,14 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .coachline{text-align:center;margin:var(--s4) auto 0;font-size:17px;color:var(--mut);max-width:620px}
 @media(max-width:980px){.coaches{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:640px){.coaches{grid-template-columns:repeat(2,1fr);gap:var(--s1)}.coachline{font-size:15px}}
+/* ladies feature */
+.lad{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);align-items:center}
+.lad-tx h2{font-size:clamp(26px,3.4vw,38px);margin:10px 0 12px}
+.lad-tx p{margin:0 0 14px;color:var(--mut);font-size:17px}
+.lad-hrs{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;color:var(--ink);margin:0 0 18px}
+.lad-img{margin:0;border-radius:var(--r3);overflow:hidden;box-shadow:var(--sh2)}
+.lad-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:980px){.lad{grid-template-columns:1fr;gap:var(--s3)}.lad-img{order:-1}}
 @media(max-width:980px){.grid4,.why .g{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}.inq,.branch{grid-template-columns:1fr}.pic{max-width:520px;transform:none}[dir=rtl] .pic{transform:none}.nav{display:none}.nav.open{display:flex;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);gap:4px;box-shadow:var(--sh2)}.nav.open a{padding:14px 4px}.burger{display:flex}.open{margin-inline-start:auto}.hd .book{display:none}}
 @media(max-width:640px){section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.open2{display:inline-flex}.hd .open{display:none}.top .wrap{justify-content:center}.top .tel,.top .wa{display:none}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
 .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.sticky .btn{min-height:50px;padding:0 10px}}
@@ -254,7 +262,10 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 </div></section>
 
 <!-- LADIES BLOCK: self-contained. Delete this whole section, the nav link, the footer link and the Ladies card to remove it. -->
-<section id="ladies" style="padding-top:0"><div class="wrap"><div class="banner rv"><div><div class="eyebrow" data-i18n="bEy">السيدات</div><h2 data-i18n="bH">دروس سباحة للسيدات</h2><p data-i18n="bP">حصص السيدات يوم الجمعة والسبت من ٧ إلى ١٠ صباحًا، في مسبح مُدفأ مع مستويات واضحة وتقييم شهري.</p></div><a class="btn btn-wh" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="bBtn">احجزي حصة للسيدات</span></a></div></div></section>
+<section id="ladies" class="ladies"><div class="wrap"><div class="lad rv">
+<div class="lad-tx"><div class="eyebrow" data-i18n="bEy">السيدات</div><h2 data-i18n="bH">حصص السيدات</h2><p data-i18n="bP">مواعيد مسبح مخصصة للسيدات، مع مدربات على الحوض.</p><p class="lad-hrs"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-i18n="bHrs">الجمعة والسبت، من ٧ لـ١٠ الصبح</span></p><a class="btn btn-nv" data-wa="Ladies" href="https://wa.me/201068007852"><span class="arr" data-i18n="bBtn">اسأل عن حصص السيدات</span></a></div>
+<figure class="lad-img"><img src="../ladies.webp" width="800" height="600" loading="lazy" alt="Two women smiling in the pool during a ladies session"></figure>
+</div></div></section>
 
 <section id="coaches"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="coEy">الكباتن</div><h2 data-i18n="coH">الفريق في الماء</h2><p data-i18n="coP">الكباتن اللي بتقابلهم في المسبح.</p></div>
