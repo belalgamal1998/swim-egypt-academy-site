@@ -14,16 +14,16 @@ jobs:
       - name: Join parts and decode
         run: |
           set -e
-          for base in hero.mp4 video.mp4 video-poster.webp; do
-            if ls ${base}.p*.b64 >/dev/null 2>&1; then
-              cat $(ls ${base}.p*.b64 | sort -V) | base64 -d > "$base"
-              git rm -q ${base}.p*.b64
-              echo "built $base $(stat -c%s "$base") bytes"
-            fi
+          for first in *.p00.b64; do
+            [ -e "$first" ] || continue
+            base="${first%.p00.b64}"
+            cat $(ls ${base}.p*.b64 | sort -V) | base64 -d > "$base"
+            git rm -q ${base}.p*.b64
+            echo "built $base $(stat -c%s "$base") bytes"
           done
           git rm -q --ignore-unmatch decode3.trigger
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
           git add -A
-          git commit -m "Add hero video, gallery clip and poster" || echo "nothing to commit"
+          git commit -m "Build video assets from parts" || echo "nothing to commit"
           git push
