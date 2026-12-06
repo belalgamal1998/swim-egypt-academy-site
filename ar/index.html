@@ -62,8 +62,8 @@ section{padding:var(--s6) 0}
 .burger i{display:block;width:20px;height:2px;background:var(--navy);box-shadow:0 6px 0 var(--navy),0 -6px 0 var(--navy)}
 /* hero */
 .hero{position:relative;color:#fff;background:var(--navy);padding:0;overflow:hidden;isolation:isolate}
-.hero .bg,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(4,29,56,.88) 0%,rgba(6,41,79,.62) 42%,rgba(6,41,79,.12) 78%,rgba(6,41,79,0) 100%)}
+.hero .bg,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%;z-index:-2}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,rgba(4,29,56,.94) 0%,rgba(6,41,79,.80) 38%,rgba(6,41,79,.42) 68%,rgba(6,41,79,.16) 100%)}
 .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:var(--s5);align-items:center;padding-top:var(--s6);padding-bottom:calc(var(--s6) + 24px)}
 .hero h1{font-size:clamp(36px,5.6vw,60px);margin:14px 0 var(--s2)}
 .hero .lead{font-size:clamp(17px,2.1vw,20px);max-width:520px;margin:0 0 var(--s4);opacity:.95}
@@ -148,6 +148,23 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .gal figcaption{font-size:13px;color:var(--mut);padding:10px 12px;background:#fff}
 @media(max-width:980px){.gal{grid-template-columns:repeat(2,1fr)}.steps{gap:var(--s2)}}
 @media(max-width:640px){.gal{grid-template-columns:repeat(2,1fr);gap:var(--s1)}.gal figcaption{display:none}.steps{grid-template-columns:1fr}.steps li{padding:var(--s3)}}
+.vidbtn{position:absolute;inset-inline-end:18px;bottom:18px;z-index:4;display:none;align-items:center;gap:8px;background:rgba(4,29,56,.72);color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:10px 16px;font:700 13px var(--f);cursor:pointer;backdrop-filter:blur(6px)}
+.vidbtn:hover{background:rgba(4,29,56,.9)}
+@media(min-width:901px){.vidbtn{display:inline-flex}}
+.frompr{margin:14px 0 0;font-size:15px;font-weight:700;color:#cfeeff;letter-spacing:.01em}
+.how2{display:grid;grid-template-columns:1.12fr .88fr;gap:var(--s5);align-items:center}
+.how2 .steps{grid-template-columns:1fr}
+.how2 .lad-img img{aspect-ratio:4/3}
+@media(max-width:980px){.how2{grid-template-columns:1fr}.how2 .lad-img{order:-1}}
+.tst{display:grid;grid-template-columns:.85fr 1.15fr;gap:var(--s5);align-items:center}
+.tstc{display:grid;gap:var(--s2)}
+.tst blockquote{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--r2);padding:18px 20px;box-shadow:var(--sh1)}
+.tst blockquote p{margin:0 0 10px;color:var(--ink);font-size:16px}
+.tst blockquote footer{display:flex;gap:8px;align-items:baseline;font-size:13px}
+.tst blockquote b{color:var(--navy)}
+.tst blockquote span{color:var(--mut)}
+@media(max-width:980px){.tst{grid-template-columns:1fr}}
+[hidden]{display:none!important}
 /* hero video */
 .hero-vid{opacity:0;transition:opacity .9s ease}.hero-vid.on{opacity:1}
 /* from the pool */
@@ -174,16 +191,17 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .soc a:hover{background:rgba(255,255,255,.24)}
 @media(max-width:980px){.vids{grid-template-columns:1fr;gap:var(--s3)}.vv .vplay{max-width:320px;margin:0 auto}.vc figcaption{text-align:start}}
 /* coaches */
-.coaches{display:grid;grid-template-columns:repeat(5,1fr);gap:var(--s2)}
+.coaches{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2)}
 .co{margin:0;border-radius:var(--r2);overflow:hidden;background:#dbe7f3;box-shadow:var(--sh1);position:relative}
 .co figcaption{position:absolute;inset-inline:0;bottom:0;padding:30px 10px 12px;background:linear-gradient(180deg,transparent,rgba(4,29,56,.9));color:#fff;text-align:center}
 .co figcaption b{display:block;font-size:15px;font-weight:800;line-height:1.25}
 .co figcaption span{font-size:12px;opacity:.88}
 .fndg{position:absolute;top:10px;inset-inline-start:10px;background:var(--cyan);color:var(--navy);font-size:11px;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.04em}
-.co img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s ease}
+.co img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;transition:transform .6s ease}
+@media(min-width:641px){.co figcaption b{font-size:clamp(13px,1.05vw,15px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .co:hover img{transform:scale(1.04)}
 .coachline{text-align:center;margin:var(--s4) auto 0;font-size:17px;color:var(--mut);max-width:620px}
-@media(max-width:980px){.coaches{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:980px){.coaches{grid-template-columns:repeat(3,1fr);gap:var(--s1)}}
 @media(max-width:640px){.coaches{grid-template-columns:repeat(2,1fr);gap:var(--s1)}.coachline{font-size:15px}}
 /* ladies feature */
 .lad{display:grid;grid-template-columns:1fr 1fr;gap:var(--s5);align-items:center}
@@ -194,6 +212,7 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 .lad-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 @media(max-width:980px){.lad{grid-template-columns:1fr;gap:var(--s3)}.lad-img{order:-1}}
 @media(max-width:980px){.grid4,.why .g{grid-template-columns:repeat(2,1fr)}.hero .wrap{grid-template-columns:1fr}.inq,.branch{grid-template-columns:1fr}.pic{max-width:520px;transform:none}[dir=rtl] .pic{transform:none}.nav{display:none}.nav.open{display:flex;position:absolute;top:100%;inset-inline:0;background:#fff;flex-direction:column;padding:var(--s2) var(--s3);border-bottom:1px solid var(--line);gap:4px;box-shadow:var(--sh2)}.nav.open a{padding:14px 4px}.burger{display:flex}.open{margin-inline-start:auto}.hd .book{display:none}}
+@media(max-width:980px){[dir=rtl] .hd .wrap{flex-direction:row-reverse}}
 @media(max-width:640px){section{padding:var(--s5) 0}.wrap{padding:0 var(--s2)}.grid4,.why .g,.hrs,.r2{grid-template-columns:1fr}.hd .wrap{min-height:72px;gap:10px}.hd .logo img{height:50px}.top .tx{display:none}.open2{display:inline-flex}.hd .open{display:none}.top .wrap{justify-content:center}.top .tel,.top .wa{display:none}.hero:before{background:linear-gradient(180deg,rgba(4,29,56,.8) 0%,rgba(6,41,79,.55) 55%,rgba(6,41,79,.25) 100%)}.hero .wrap{padding-top:var(--s5)}.hero .cta .btn{width:100%}.age,.banner,.inq{padding:var(--s3)}.pills button{flex:1;min-width:calc(50% - 10px)}
 .sticky{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}.sticky .btn{min-height:50px;padding:0 10px}}
 </style><script type="application/ld+json">
@@ -218,14 +237,15 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 </div></header>
 <main id="main">
 <section class="hero" id="top" data-video="../hero.mp4">
-<picture><source media="(max-width:640px)" srcset="../pool-m.webp"><img class="bg" src="../pool-d.webp" width="1600" height="640" alt="" fetchpriority="high"></picture>
+<picture><source media="(max-width:640px)" srcset="../hero-kid-m.webp"><img class="bg" src="../hero-kid.webp" width="1600" height="640" alt="" fetchpriority="high"></picture>
+<button class="vidbtn" id="vidbtn" type="button" data-i18n="vidBtn">▶ شغّل فيديو الخلفية</button>
 <div class="wrap">
 <div>
 <div class="eyebrow" data-i18n="hEy">سويم إيجيبت أكاديمي · الرحاب، القاهرة الجديدة</div>
 <h1 data-i18n="hH1">تعلّم السباحة بثقة</h1>
 <p class="lead" data-i18n="hP">مجموعات صغيرة من ٤ إلى ٥ سباحين في مسبح مُدفأ، مع برنامج مستويات واضح وتقييم شهري لكل سباح.</p>
 <div class="cta"><a class="btn btn-wa" data-wa="trial" href="https://wa.me/201068007852"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2z"/></svg><span data-i18n="hTrial">احجز حصة تجريبية</span></a><a class="btn btn-ol" href="tel:+201068007852" data-i18n="hCall">اتصل 01068007852</a>
-<div class="soc"><a href="https://www.instagram.com/swimegyptacademy" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1DQQ3EbwLy/" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.5v3h2.8v8z"/></svg></a></div></div>
+<p class="frompr" data-i18n="fromPr">من ١٬٤٠٠ ج.م / شهر</p><div class="soc"><a href="https://www.instagram.com/swimegyptacademy" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg></a><a href="https://www.facebook.com/share/1DQQ3EbwLy/" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.5v3h2.8v8z"/></svg></a></div></div>
 <div class="chips"><b data-i18n="c1">مسبح مُدفأ</b><b data-i18n="c2">مجموعات من ٤ إلى ٥</b><b data-i18n="c3">برنامج مستويات</b><b data-i18n="c4">تقييم شهري</b></div>
 </div>
 <figure class="pic" style="margin:0"><img src="../hero-group.webp" width="960" height="720" alt="A coach in the pool with four smiling young swimmers sitting on the pool edge">
@@ -241,11 +261,11 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 
 <section id="how" class="hiw"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="hiEy">إزاي تبدأ</div><h2 data-i18n="hiH">من أول رسالة لأول عرض</h2><p data-i18n="hiP">ثلاث خطوات بسيطة، ومدرب معاك من أول حصة.</p></div>
-<ol class="steps">
+<div class="how2"><ol class="steps">
 <li class="rv"><span class="n" aria-hidden="true" data-i18n="n1">١</span><h3 data-i18n="st1h">احجز حصة تجريبية</h3><p data-i18n="st1p">كلّمنا على واتساب واختار الوقت اللي يناسبك.</p></li>
 <li class="rv"><span class="n" aria-hidden="true" data-i18n="n2">٢</span><h3 data-i18n="st2h">تقييم في الماء</h3><p data-i18n="st2p">في أول حصة المدرب يشوف راحة السباح في الماء ومهاراته الأساسية.</p></li>
 <li class="rv"><span class="n" aria-hidden="true" data-i18n="n3">٣</span><h3 data-i18n="st3h">تحديد المستوى</h3><p data-i18n="st3p">بنحدد المجموعة والمستوى المناسب، وبعدها تقييم شهري.</p></li>
-</ol>
+</ol><figure class="lad-img rv"><img src="../how-edge.webp" width="800" height="600" loading="lazy" alt="A young swimmer standing at the pool edge, ready to get in"></figure></div>
 </div></section>
 
 <section id="classes"><div class="wrap">
@@ -281,9 +301,9 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 </div></section>
 
 <section id="gallery"><div class="wrap">
-<div class="sh rv"><div class="eyebrow" data-i18n="gaEy">الصور</div><h2 data-i18n="gaH">جوه الأكاديمية</h2><p data-i18n="gaP">صور من مسبحنا في الرحاب.</p></div>
+<div class="sh rv"><div class="eyebrow" data-i18n="gaEy">الصور</div><h2 data-i18n="gaH">جوه الأكاديمية</h2><p data-i18n="gaP">صور من مسبحنا في الرحاب. أيوه، الأطفال بينتظروا الحصة.</p></div>
 <div class="gal rv">
-<figure><img src="../group.webp" width="800" height="600" loading="lazy" alt="A coach in the pool with four young swimmers sitting on the pool edge"><figcaption data-i18n="g1">مدربين وسباحين</figcaption></figure>
+<figure><img src="../gal-excited.webp" width="800" height="600" loading="lazy" alt="A coach and a young swimmer cheering in the pool"><figcaption data-i18n="g1">مدربين وسباحين</figcaption></figure>
 <figure><img src="../coach-child.webp" width="800" height="600" loading="lazy" alt="A coach and a young swimmer giving thumbs up in the pool"><figcaption data-i18n="g2">تدريب فردي في الماء</figcaption></figure>
 <figure><img src="../card-private.webp" width="720" height="480" loading="lazy" alt="The academy pool with lane ropes under a clear sky"><figcaption data-i18n="g3">مسبحنا المُدفأ</figcaption></figure>
 <figure><img src="../sunset4.webp" width="800" height="600" loading="lazy" alt="A young swimmer in a cap and goggles at sunset"><figcaption data-i18n="g4">حصص المساء</figcaption></figure>
@@ -298,6 +318,17 @@ footer small{display:block;margin-top:var(--s4);opacity:.7}
 <figure class="vc rv"><button type="button" class="vplay" data-src="../../clip3.mp4" aria-label="Play clip: a swimmer crossing the pool"><img src="../poster3.webp" width="848" height="478" loading="lazy" alt="A swimmer in a red swimsuit crossing the pool"><span class="pbtn" aria-hidden="true"></span></button><figcaption data-i18n="v3c">مشوار كامل</figcaption></figure>
 </div>
 </div></section>
+
+<section id="reviews" class="alt" hidden><div class="wrap">
+<div class="sh rv"><div class="eyebrow" data-i18n="tstEy">أولياء الأمور</div><h2 data-i18n="tstH">بيقولوا إيه</h2><p data-i18n="tstP">كلمات قصيرة من أسر في المسبح.</p></div>
+<div class="tst">
+<figure class="lad-img rv"><img src="../testi-pair.webp" width="800" height="600" loading="lazy" alt="A coach and a young swimmer smiling in the pool"></figure>
+<div class="tstc">
+<blockquote class="rv"><p data-i18n="t1p">[نص مؤقت] شهادة قصيرة من أحد أولياء الأمور.</p><footer><b data-i18n="t1n">[اسم ولي الأمر]</b><span data-i18n="t1m">مجموعة الأطفال</span></footer></blockquote>
+<blockquote class="rv"><p data-i18n="t2p">[نص مؤقت] شهادة قصيرة من أحد أولياء الأمور.</p><footer><b data-i18n="t2n">[اسم ولي الأمر]</b><span data-i18n="t2m">حصص السيدات</span></footer></blockquote>
+<blockquote class="rv"><p data-i18n="t3p">[نص مؤقت] شهادة قصيرة من أحد أولياء الأمور.</p><footer><b data-i18n="t3n">[اسم ولي الأمر]</b><span data-i18n="t3m">الحصص الخاصة</span></footer></blockquote>
+</div>
+</div></div></section>
 
 <section id="hours" class="alt"><div class="wrap">
 <div class="sh rv"><div class="eyebrow" data-i18n="hrEy">مواعيد العمل</div><h2 data-i18n="hrH">متى تسبح</h2></div>
